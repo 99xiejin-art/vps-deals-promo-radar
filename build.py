@@ -23,6 +23,7 @@ import hashlib
 import html as html_mod
 import json
 import re
+import shutil
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -636,6 +637,20 @@ def build(cfg, write=True) -> dict:
     active = sort_active(offers)
     all_display = [o for o in offers if is_displayable(o)]
 
+    # 清掉上一次构建留下的生成目录：厂商页、详情页、对比页、sitemap 等每次全量重写。
+    # 这样从 site.ilang 里删掉一家厂商/一条优惠后，旧页面不会残留在 site/ 里。
+    if write:
+        for stale in ("deal", "provider"):
+            d = out / stale
+            if d.is_dir():
+                shutil.rmtree(d)
+            elif d.exists():
+                d.unlink()
+        for stale in ("index.html", "compare.html", "about.html", "404.html", "sitemap.xml", "robots.txt", "feed.xml"):
+            f = out / stale
+            if f.exists():
+                f.unlink()
+
     pages = {}
     pages["index.html"] = build_home(cfg, doc, active, providers_by_name)
     pages["compare.html"] = build_compare(cfg, doc, active, providers_by_name)
@@ -662,9 +677,12 @@ def build(cfg, write=True) -> dict:
     og = og.replace("{{brand}}", h(brand_name(cfg))).replace("{{line2}}", h(f'{len(active)} verified plans from {len(cfg.providers)} hosts')).replace("{{line3}}", h(f'Updated {long_date(doc.get("generated_at"))} · prices from official pages')).replace("{{accent}}", getattr(cfg, "render", {}).get("accent", "#0f766e"))
     (assets / "og.svg").write_text(og, encoding="utf-8")
 
-    # 对外的数据副本（给想复用的人）
+    # 对外的数据副本（给想复用的人）：只留当前配置里的厂商，删掉的厂商不能残留在站点上
+    public_doc = dict(doc)
+    public_doc["offers"] = offers
+    public_doc["providers"] = [p.name for p in cfg.providers]
     (out / "data").mkdir(exist_ok=True)
-    (out / "data" / "offers.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
+    (out / "data" / "offers.json").write_text(json.dumps(public_doc, ensure_ascii=False, indent=1), encoding="utf-8")
 
     gen = doc.get("generated_at") or ""
     urls = [("", gen), ("compare.html", gen), ("about.html", gen)]
