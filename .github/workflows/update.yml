@@ -1,0 +1,44 @@
+name: Update VPS deals site
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'   # every 6 hours
+  workflow_dispatch:        # allow manual trigger
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'site/**'
+      - 'data/offers.json'
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run scraper
+        run: python scraper.py
+
+      - name: Build site
+        run: python build.py
+
+      - name: Commit changes
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: 'auto: update offers and rebuild site'
+          file_pattern: 'data/offers.json site/** data/raw/** .ilang/site.ilang'
+
+      - name: Upload site artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: site/

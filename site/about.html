@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How VPS Deals works</title>
+<meta name="description" content="This is an independent price tracker for VPS hosting. It is not affiliated with the hosts listed unless a link is explicitly marked as an affiliate link (none are, at the moment).">
+<link rel="canonical" href="https://vps-deals-promo-radar.pages.dev/about.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VPS Deals · VPS price tracker">
+<meta property="og:title" content="How VPS Deals works">
+<meta property="og:description" content="This is an independent price tracker for VPS hosting. It is not affiliated with the hosts listed unless a link is explicitly marked as an affiliate link (none are, at the moment).">
+<meta property="og:url" content="https://vps-deals-promo-radar.pages.dev/about.html">
+<meta property="og:image" content="https://vps-deals-promo-radar.pages.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="VPS Deals · VPS price tracker - live VPS prices from official host pages">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How VPS Deals works">
+<meta name="twitter:description" content="This is an independent price tracker for VPS hosting. It is not affiliated with the hosts listed unless a link is explicitly marked as an affiliate link (none are, at the moment).">
+<meta name="twitter:image" content="https://vps-deals-promo-radar.pages.dev/assets/og.png">
+<link rel="alternate" type="application/atom+xml" title="VPS Deals price changes" href="feed.xml">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://vps-deals-promo-radar.pages.dev/"},{"@type":"ListItem","position":2,"name":"How this works","item":"https://vps-deals-promo-radar.pages.dev/about.html"}]}</script>
+
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./"><span class="logo-mark">▮</span>VPS Deals</a>
+    <nav>
+      <a href="./">Home</a>
+      <a href="compare.html">Compare</a>
+      <a href="about.html">How this works</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+<nav class="crumbs"><a href="index.html">Home</a> / <span>How this works</span></nav>
+<h1>How this site works</h1>
+<p class="lead">This is an independent price tracker for VPS hosting. It is not affiliated with the hosts listed unless a link is explicitly marked as an affiliate link (none are, at the moment).</p>
+<section><h2>Where the data comes from</h2><p>A deterministic Python pipeline fetches each host's public pricing page every 6 hours from GitHub Actions, parses the plans it can verify from the server-rendered page, and rebuilds this static site. No AI model runs at build time, no API keys are used, and nothing is scraped from behind a login.</p>
+<p class="muted">Last pipeline run: 23 December 2026</p></section>
+<section><h2>What we will never do</h2><ul><li>We never invent a price, a discount or a validity date. If a price cannot be read, the plan is not listed.</li><li>We never use a crossed-out original price, a renewal price or a teaser price as the current price.</li><li>We never show an expired or no-longer-listed plan as an active deal.</li><li>We respect every host&#x27;s robots.txt and skip pages we are asked not to fetch.</li><li>We do not run ads in brand search, inject cookies, or buy traffic.</li></ul></section>
+<section><p><a href="sitemap.xml">Sitemap</a> · <a href="feed.xml">Open price change feed (Atom)</a></p></section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p><b>VPS Deals</b> · Live VPS prices, read straight from official host pages</p>
+    <p class="fine">Independent price tracker. Prices, plan names and availability belong to each host and can change at any time - always confirm on the official page.</p>
+    <p class="fine">© 2026 VPS Deals · Site rules: .ilang/site.ilang</p>
+  </div>
+</footer>
+</body>
+</html>

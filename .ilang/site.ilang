@@ -1,0 +1,38 @@
+ILANG
+TYPE config
+PROJECT vps-deals-promo-radar
+LANG zh
+
+::STATE{@SITE,brand:vps-deals, niche:vps主机, domain:"", base_url:"", locale:en-US, language:en, currency:USD, repo:"", x_handle:"", timezone:UTC}
+
+::STATE{@BUILD, frequency:6h, output_dir:site, offers_data:data/offers.json, raw_cache:data/raw, templates_dir:templates}
+
+::STATE{@RUNTIME, inference:0, api_keys:0, servers:0, crawler:"python-stdlib", user_agent:"vps-deals-promo-radar/1.0 (public price pages; robots.txt respected)"}
+
+::MODULE{PROVIDERS|title:抓哪几家 这里改了站就变}
+  hetzner | https://www.hetzner.com | https://www.hetzner.com/cloud/cost-optimized/ | https://www.hetzner.com/cloud/regular-performance/ | https://www.hetzner.com/cloud/general-purpose/ | parse:hetzner | affiliate:
+  netcup | https://www.netcup.com | https://www.netcup.com/en/server/vps | parse:netcup | affiliate:
+  ovhcloud | https://www.ovhcloud.com | https://www.ovhcloud.com/en/vps/ | parse:ovh | affiliate:
+  ionos | https://www.ionos.com | https://www.ionos.com/servers/vps | parse:ionos | affiliate:
+  accuwebhosting | https://www.accuwebhosting.com | https://www.accuwebhosting.com/vps-hosting | parse:accuweb-ld | affiliate:
+  knownhost | https://www.knownhost.com | https://www.knownhost.com/managed-vps | parse:knownhost | affiliate:
+  cloudzy | https://cloudzy.com | https://cloudzy.com/pricing/ | parse:cloudzy | affiliate:
+  lunanode | https://www.lunanode.com | https://www.lunanode.com/pricing | parse:lunanode | affiliate:
+  hostwinds | https://www.hostwinds.com | https://www.hostwinds.com/vps/linux | parse:hostwinds | affiliate:
+
+::MODULE{FIELDS|title:每条优惠提取什么}
+  title price currency offer_url valid_until source_url fetched_at
+
+::RULE{抓不到 price⇒这条不写 price 字段 也不写进结构化数据 不许拿估的填}
+::RULE{valid_until 已过⇒标记过期或下架 不许留着冒充有效}
+::BOUNDARY{never:编优惠 编价格 编佣金|scope:permanent}
+::RULE{运行时零推理 零API密钥 零服务器 纯Python标准库|scope:permanent}
+::RULE{只抓公开的优惠页 sitemap feed 遵守 robots.txt 不绕反爬 不抓登录后的内容|scope:permanent}
+::RULE{去重键 厂商+方案名+币种 一个方案一条 取不到型号名整条丢弃 不拿页面原文当标题|scope:permanent}
+::RULE{价格只取当期售价 原价 划线价 续费价 加购价 不算当期售价 拿不准就丢这条|scope:permanent}
+
+::RULE{render:fx_EUR=1.08}
+::RULE{render:brand_display=VPS Deals}
+::RULE{render:featured_limit=30}
+::RULE{render:show_unavailable=yes}
+::RULE{render:default_language=en}

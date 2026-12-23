@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ desc }}">
+<link rel="canonical" href="{{ canonical }}">
+{{ noindex_meta }}
+<meta property="og:type" content="{{ og_type }}">
+<meta property="og:site_name" content="{{ site_name }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ desc }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ og_image }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ site_name }} - live VPS prices from official host pages">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ title }}">
+<meta name="twitter:description" content="{{ desc }}">
+<meta name="twitter:image" content="{{ og_image }}">
+<link rel="alternate" type="application/atom+xml" title="{{ brand }} price changes" href="{{ root_href }}feed.xml">
+<link rel="icon" href="{{ root_href }}assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{ root_href }}assets/style.css">
+{{ extra_head }}
+{{ jsonld }}
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="{{ home_href }}"><span class="logo-mark">▮</span>{{ brand }}</a>
+    <nav>
+      <a href="{{ home_href }}">{{ nav_home }}</a>
+      <a href="{{ root_href }}compare.html">{{ nav_compare }}</a>
+      <a href="{{ root_href }}about.html">{{ nav_about }}</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+{{ body }}
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p><b>{{ brand }}</b> · {{ tagline }}</p>
+    <p class="fine">{{ footer_independent }}</p>
+    <p class="fine">© {{ year }} {{ brand }} · {{ footer_rules }}</p>
+  </div>
+</footer>
+</body>
+</html>
