@@ -6,3 +6,4 @@ __pycache__/
 Thumbs.db
 .ilang/_*.ilang
 site-selftest/
+.wrangler/
