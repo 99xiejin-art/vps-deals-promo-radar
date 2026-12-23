@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>VPS Deals - VPS price changes</title>
-  <link href="https://vps-deals-promo-radar.pages.dev/feed.xml" rel="self"/>
-  <link href="https://vps-deals-promo-radar.pages.dev/"/>
-  <id>https://vps-deals-promo-radar.pages.dev/</id>
+  <link href="https://vps-price-radar.pages.dev/feed.xml" rel="self"/>
+  <link href="https://vps-price-radar.pages.dev/"/>
+  <id>https://vps-price-radar.pages.dev/</id>
   <updated>2026-12-23T15:33:40Z</updated>
   <author><name>VPS Deals</name></author>
 </feed>

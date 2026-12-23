@@ -213,12 +213,18 @@ def sort_active(offers: list[dict]) -> list[dict]:
 
 # ---------------------------------------------------------------- 页面骨架
 
+def canonical_path(path: str) -> str:
+    """Cloudflare Pages (and similar hosts) redirect /x.html -> /x, so the canonical
+    URL must be the clean one; otherwise every page declares a URL that 308s elsewhere."""
+    return path[:-5] if path.endswith(".html") and "/" in path else path
+
+
 def page(cfg, title: str, desc: str, path: str, body: str, jsonld: list | None = None,
          crumbs: list | None = None, og_type="website", extra_head: str = "", noindex=False) -> str:
     base = cfg.base_url
     brand = getattr(cfg, "render", {}).get("brand_display") or brand_name(cfg)
     site_name = f"{brand} · VPS price tracker"
-    canonical = f"{base}/{path}" if path else f"{base}/"
+    canonical = f"{base}/{canonical_path(path)}" if path else f"{base}/"
     if jsonld is None:
         jsonld = []
     if crumbs:
@@ -354,7 +360,7 @@ def build_home(cfg, doc, active, providers_by_name) -> str:
         "@context": "https://schema.org", "@type": "ItemList", "name": "Cheapest VPS plans",
         "itemListOrder": "https://schema.org/ItemListOrderAscending",
         "numberOfItems": len(active[:limit]),
-        "itemListElement": [{"@type": "ListItem", "position": i, "url": f'{cfg.base_url}/{deal_url(o)}', "name": f'{o["title"]} - {money(o["price"], o["currency"])}/mo'}
+        "itemListElement": [{"@type": "ListItem", "position": i, "url": f'{cfg.base_url}/{canonical_path(deal_url(o))}', "name": f'{o["title"]} - {money(o["price"], o["currency"])}/mo'}
                             for i, o in enumerate(active[:limit], 1)],
     }
     title = f'{brand_name(cfg)}: VPS deals & live host prices - {month_year(gen)}'
@@ -427,7 +433,7 @@ def build_provider(cfg, doc, pcfg, offers, active_all, providers_by_name, lang="
         for o in active:
             sys_avail = "OutOfStock" if o.get("availability_note") else ("InStock" if o.get("status") == "active" else "Discontinued")
             od = {"@type": "Offer", "name": o["model"], "price": o["price"], "priceCurrency": o["currency"],
-                  "url": f'{cfg.base_url}/{deal_url(o)}', "availability": f"https://schema.org/{sys_avail}"}
+                  "url": f'{cfg.base_url}/{canonical_path(deal_url(o))}', "availability": f"https://schema.org/{sys_avail}"}
             if o.get("valid_until"):
                 od["priceValidUntil"] = o["valid_until"]
             offers_ld.append(od)
@@ -567,7 +573,7 @@ var h=b.getAttribute("data-host");rows.forEach(function(r){{r.style.display=(h==
 </script>'''
     item_list = {"@context": "https://schema.org", "@type": "ItemList", "name": "VPS price comparison",
                  "numberOfItems": len(active),
-                 "itemListElement": [{"@type": "ListItem", "position": i, "url": f'{cfg.base_url}/{deal_url(o)}', "name": o["title"]} for i, o in enumerate(active, 1)]}
+                 "itemListElement": [{"@type": "ListItem", "position": i, "url": f'{cfg.base_url}/{canonical_path(deal_url(o))}', "name": o["title"]} for i, o in enumerate(active, 1)]}
     crumbs = [("Home", ""), (t("nav_compare"), path)]
     return page(cfg, title, desc, path, body, [item_list], crumbs)
 
@@ -612,7 +618,7 @@ def build_feed(cfg, doc, active) -> str:
             summ = f'{o["title"]}: price changed from {money(o["price_changed_from"], o["currency"])} to {money(o["price"], o["currency"])} per month.'
         else:
             summ = f'{o["title"]}: {money(o["price"], o["currency"])} per month at {o["provider_title"]} (new on {brand_name(cfg)}).'
-        link = f'{cfg.base_url}/{deal_url(o)}'
+        link = f'{cfg.base_url}/{canonical_path(deal_url(o))}'
         entries.append(f'  <entry>\n    <title>{esc(o["title"])}</title>\n    <link href="{esc(link)}"/>\n    <id>{esc(link)}</id>\n    <updated>{esc(upd)}</updated>\n    <summary>{esc(summ)}</summary>\n  </entry>\n')
     return ('<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n'
             f'  <title>{esc(brand_name(cfg))} - VPS price changes</title>\n  <link href="{esc(cfg.base_url)}/feed.xml" rel="self"/>\n'
@@ -688,9 +694,9 @@ def build(cfg, write=True) -> dict:
     urls = [("", gen), ("compare.html", gen), ("about.html", gen)]
     for p in cfg.providers:
         last = max([o.get("fetched_at", gen) for o in offers if o["provider"] == p.name] or [gen])
-        urls.append((f"provider/{slug(p.name)}.html", last))
+        urls.append((canonical_path(f"provider/{slug(p.name)}.html"), last))
     for o in deals:
-        urls.append((deal_url(o), o.get("fetched_at") or gen))
+        urls.append((canonical_path(deal_url(o)), o.get("fetched_at") or gen))
     pages["sitemap.xml"] = build_sitemap(cfg, urls)
     pages["robots.txt"] = build_robots(cfg)
     pages["feed.xml"] = build_feed(cfg, doc, active)

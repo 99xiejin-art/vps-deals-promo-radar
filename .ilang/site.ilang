@@ -3,7 +3,7 @@ TYPE config
 PROJECT vps-deals-promo-radar
 LANG zh
 
-::STATE{@SITE,brand:vps-deals, niche:vps主机, domain:"", base_url:"", locale:en-US, language:en, currency:USD, repo:"", x_handle:"", timezone:UTC}
+::STATE{@SITE,brand:vps-deals, niche:vps主机, domain:"vps-price-radar.pages.dev", base_url:"https://vps-price-radar.pages.dev", locale:en-US, language:en, currency:USD, repo:"https://github.com/99xiejin-art/vps-deals-promo-radar", x_handle:"", timezone:UTC}
 
 ::STATE{@BUILD, frequency:6h, output_dir:site, offers_data:data/offers.json, raw_cache:data/raw, templates_dir:templates}
 

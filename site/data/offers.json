@@ -17,139 +17,15 @@
   "providers_with_offers": 9
  },
  "providers": [
-  {
-   "name": "hetzner",
-   "homepage": "https://www.hetzner.com",
-   "parse": "hetzner",
-   "sources": [
-    "https://www.hetzner.com/cloud/cost-optimized/",
-    "https://www.hetzner.com/cloud/regular-performance/",
-    "https://www.hetzner.com/cloud/general-purpose/"
-   ],
-   "fetched_at": "2026-12-23T15:33:40Z",
-   "status": "ok",
-   "notes": [
-    "hetzner: CX23 页面标着 not available（仅价格可查）",
-    "hetzner: CAX11 页面标着 not available（仅价格可查）",
-    "hetzner: CX33 页面标着 not available（仅价格可查）",
-    "hetzner: CAX21 页面标着 not available（仅价格可查）",
-    "hetzner: CX43 页面标着 not available（仅价格可查）",
-    "hetzner: CAX31 页面标着 not available（仅价格可查）",
-    "hetzner: CX53 页面标着 not available（仅价格可查）",
-    "hetzner: CAX41 页面标着 not available（仅价格可查）"
-   ],
-   "offer_count": 26
-  },
-  {
-   "name": "netcup",
-   "homepage": "https://www.netcup.com",
-   "parse": "netcup",
-   "sources": [
-    "https://www.netcup.com/en/server/vps"
-   ],
-   "fetched_at": "2026-12-23T15:33:40Z",
-   "status": "ok",
-   "notes": [],
-   "offer_count": 5
-  },
-  {
-   "name": "ovhcloud",
-   "homepage": "https://www.ovhcloud.com",
-   "parse": "ovh",
-   "sources": [
-    "https://www.ovhcloud.com/en/vps/"
-   ],
-   "fetched_at": "2026-12-23T15:33:40Z",
-   "status": "ok",
-   "notes": [],
-   "offer_count": 4
-  },
-  {
-   "name": "ionos",
-   "homepage": "https://www.ionos.com",
-   "parse": "ionos",
-   "sources": [
-    "https://www.ionos.com/servers/vps"
-   ],
-   "fetched_at": "2026-12-23T15:33:40Z",
-   "status": "ok",
-   "notes": [
-    "ionos: 跳过非套餐卡（推广 / 客户评价）",
-    "ionos: 跳过非套餐卡（推广 / 客户评价）",
-    "ionos: 跳过非套餐卡（推广 / 客户评价）",
-    "ionos: 跳过非套餐卡（推广 / 客户评价）",
-    "ionos: 跳过非套餐卡（推广 / 客户评价）",
-    "ionos: 跳过非套餐卡（推广 / 客户评价）",
-    "ionos: 跳过非套餐卡（推广 / 客户评价）",
-    "ionos: 跳过非套餐卡（推广 / 客户评价）",
-    "ionos: 跳过非套餐卡（推广 / 客户评价）",
-    "ionos: 跳过非套餐卡（推广 / 客户评价）",
-    "ionos: 跳过非套餐卡（推广 / 客户评价）",
-    "ionos: 跳过非套餐卡（推广 / 客户评价）",
-    "ionos: 跳过非套餐卡（推广 / 客户评价）"
-   ],
-   "offer_count": 4
-  },
-  {
-   "name": "accuwebhosting",
-   "homepage": "https://www.accuwebhosting.com",
-   "parse": "accuweb-ld",
-   "sources": [
-    "https://www.accuwebhosting.com/vps-hosting"
-   ],
-   "fetched_at": "2026-12-23T15:33:40Z",
-   "status": "ok",
-   "notes": [],
-   "offer_count": 8
-  },
-  {
-   "name": "knownhost",
-   "homepage": "https://www.knownhost.com",
-   "parse": "knownhost",
-   "sources": [
-    "https://www.knownhost.com/managed-vps"
-   ],
-   "fetched_at": "2026-12-23T15:33:40Z",
-   "status": "ok",
-   "notes": [],
-   "offer_count": 5
-  },
-  {
-   "name": "cloudzy",
-   "homepage": "https://cloudzy.com",
-   "parse": "cloudzy",
-   "sources": [
-    "https://cloudzy.com/pricing/"
-   ],
-   "fetched_at": "2026-12-23T15:33:40Z",
-   "status": "ok",
-   "notes": [],
-   "offer_count": 10
-  },
-  {
-   "name": "lunanode",
-   "homepage": "https://www.lunanode.com",
-   "parse": "lunanode",
-   "sources": [
-    "https://www.lunanode.com/pricing"
-   ],
-   "fetched_at": "2026-12-23T15:33:40Z",
-   "status": "ok",
-   "notes": [],
-   "offer_count": 19
-  },
-  {
-   "name": "hostwinds",
-   "homepage": "https://www.hostwinds.com",
-   "parse": "hostwinds",
-   "sources": [
-    "https://www.hostwinds.com/vps/linux"
-   ],
-   "fetched_at": "2026-12-23T15:33:40Z",
-   "status": "ok",
-   "notes": [],
-   "offer_count": 10
-  }
+  "hetzner",
+  "netcup",
+  "ovhcloud",
+  "ionos",
+  "accuwebhosting",
+  "knownhost",
+  "cloudzy",
+  "lunanode",
+  "hostwinds"
  ],
  "offers": [
   {
