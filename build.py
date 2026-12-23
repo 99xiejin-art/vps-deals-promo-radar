@@ -23,7 +23,6 @@ import hashlib
 import html as html_mod
 import json
 import re
-import shutil
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -235,7 +234,7 @@ def page(cfg, title: str, desc: str, path: str, body: str, jsonld: list | None =
     prefix = "../" if "/" in path else ""
     repl = {
         "{{ lang }}": cfg.language, "{{ title }}": h(title), "{{ desc }}": h(desc), "{{ canonical }}": h(canonical),
-        "{{ site_name }}": h(site_name), "{{ brand }}": h(brand), "{{ og_image }}": h(f"{base}/assets/og.png"),
+        "{{ site_name }}": h(site_name), "{{ brand }}": h(brand), "{{ og_image }}": h(f"{base}/assets/og.svg"),
         "{{ og_type }}": og_type, "{{ jsonld }}": ld, "{{ body }}": body, "{{ root_href }}": prefix,
         "{{ home_href }}": (prefix + "index.html") if prefix else "./",
         "{{ nav_home }}": t("nav_home"), "{{ nav_compare }}": t("nav_compare"), "{{ nav_about }}": t("nav_about"),
@@ -618,17 +617,6 @@ def build_feed(cfg, doc, active) -> str:
             f'  <title>{esc(brand_name(cfg))} - VPS price changes</title>\n  <link href="{esc(cfg.base_url)}/feed.xml" rel="self"/>\n'
             f'  <link href="{esc(cfg.base_url)}/"/>\n  <id>{esc(cfg.base_url)}/</id>\n  <updated>{esc(gen)}</updated>\n'
             f'  <author><name>{esc(brand_name(cfg))}</name></author>\n' + "".join(entries) + "</feed>\n")
-
-
-def write_site_files(cfg, html: str, out: Path):
-    out.mkdir(parents=True, exist_ok=True)
-    if out.exists():
-        for child in out.iterdir():
-            if child.is_dir():
-                shutil.rmtree(child)
-            else:
-                child.unlink()
-    (out / "index.html").write_text(html, encoding="utf-8")
 
 
 def build(cfg, write=True) -> dict:
