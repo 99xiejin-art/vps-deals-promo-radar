@@ -216,7 +216,7 @@ def sort_active(offers: list[dict]) -> list[dict]:
 def canonical_path(path: str) -> str:
     """Cloudflare Pages (and similar hosts) redirect /x.html -> /x, so the canonical
     URL must be the clean one; otherwise every page declares a URL that 308s elsewhere."""
-    return path[:-5] if path.endswith(".html") and "/" in path else path
+    return path[:-5] if path.endswith(".html") else path
 
 
 def page(cfg, title: str, desc: str, path: str, body: str, jsonld: list | None = None,
@@ -599,7 +599,7 @@ def build_404(cfg) -> str:
 
 
 def build_sitemap(cfg, urls: list[tuple[str, str]]) -> str:
-    rows = "".join(f"  <url>\n    <loc>{esc(cfg.base_url + '/' + p if p else cfg.base_url + '/')}</loc>\n    <lastmod>{esc(lm)}</lastmod>\n  </url>\n" for p, lm in urls)
+    rows = "".join(f"  <url>\n    <loc>{esc(cfg.base_url + '/' + canonical_path(p) if p else cfg.base_url + '/')}</loc>\n    <lastmod>{esc(lm)}</lastmod>\n  </url>\n" for p, lm in urls)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + "</urlset>\n")
 
 
