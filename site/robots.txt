@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vps-price-radar.pages.dev/sitemap.xml
+Sitemap: https://vpspriceradar.com/sitemap.xml
