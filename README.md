@@ -2,7 +2,7 @@
 
 A zero-cost, self-updating VPS price tracker.
 
-**Live site: https://vps-price-radar.pages.dev**
+**Live site: https://vpspriceradar.com**
 
 Brand: **VPS Deals** — a niche tracker for VPS hosting offers (9 hosts, ~91 verified plans) that anyone can check in one place, with every price traceable to the host's own pricing page. First-party channel is this GitHub repository and the site itself; no paid ads, no brand bidding.
 
