@@ -26,6 +26,7 @@ jobs:
           python-version: '3.12'
 
       - name: Run scraper
+        if: github.event_name != 'push'
         run: python scraper.py
 
       - name: Build site
@@ -37,7 +38,19 @@ jobs:
           commit_message: 'auto: update offers and rebuild site'
           file_pattern: 'data/offers.json site/** data/raw/** .ilang/site.ilang'
 
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Build and test agent service
+        run: |
+          npm ci --prefix agent
+          npm run build --prefix agent
+          npm test --prefix agent
+
       - name: Deploy to Cloudflare Pages
+        id: deploy
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -49,3 +62,4 @@ jobs:
         with:
           name: site
           path: site/
+

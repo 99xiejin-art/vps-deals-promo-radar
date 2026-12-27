@@ -604,7 +604,7 @@ def build_sitemap(cfg, urls: list[tuple[str, str]]) -> str:
 
 
 def build_robots(cfg) -> str:
-    return (f"User-agent: *\nAllow: /\n\nSitemap: {cfg.base_url}/sitemap.xml\n")
+    return (f"User-agent: *\nAllow: /\nContent-Signal: search=yes, ai-input=no, ai-train=no\n\nSitemap: {cfg.base_url}/sitemap.xml\n")
 
 
 def build_feed(cfg, doc, active) -> str:
@@ -708,6 +708,17 @@ def build(cfg, write=True) -> dict:
             fp.parent.mkdir(parents=True, exist_ok=True)
             fp.write_text(content, encoding="utf-8")
         # 不复制 404.html 进 sitemap（已自然排除）
+    if write:
+        from agent_support import publish
+        records = []
+        for o in active:
+            if o not in deals:
+                continue
+            record = {k: o[k] for k in ("key", "provider", "provider_title", "model", "title", "price", "currency", "price_unit", "status", "source_url", "fetched_at", "valid_until", "availability", "ram", "cpu", "storage", "term", "vat_note") if k in o}
+            record["id"] = hashlib.sha256(o["key"].encode()).hexdigest()[:20]
+            record["url"] = cfg.base_url + "/" + canonical_path(deal_url(o))
+            records.append(record)
+        publish(out, pages, records, cfg.base_url)
     return {"pages": len(pages), "deals": len(deals), "active": len(active), "providers": len(cfg.providers), "out": str(out)}
 
 
@@ -723,3 +734,4 @@ def main(argv=None):
 
 if __name__ == "__main__":
     sys.exit(main())
+
