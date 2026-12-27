@@ -22,6 +22,8 @@ LANG zh
 
 ::RULE{affiliate_audit:2026-12-28 Hetzner referral discontinued; Cloudzy no public affiliate application found; LunaNode no public affiliate application found. Affiliate fields remain empty until approved links are issued.}
 
+::RULE{affiliate_review_sources:Hetzner https://docs.hetzner.com/cloud/general/faq/ ; Cloudzy https://cloudzy.com/advertise-with-us/ ; LunaNode https://wiki.lunanode.com/index.php/Reselling}
+
 ::MODULE{FIELDS|title:每条优惠提取什么}
   title price currency offer_url valid_until source_url fetched_at
 
