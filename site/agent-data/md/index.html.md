@@ -151,6 +151,10 @@ Prices checked 27 December 2026
 
 USD prices are the host's own listed price. Other currencies are shown as billed; the USD figure in brackets is a reference conversion at the stored rate, not the amount you will be charged. Some European hosts show prices including or excluding VAT - the host's note is shown next to the price where we could read it. 
 
+## VPS guides 
+
+- [cheap vps monthly price comparison ](https://vpspriceradar.com/guides/cheap-vps-monthly-price-comparison)
+
 VPS Deals  · Live VPS prices, read straight from official host pages 
 
 Independent price tracker. Prices, plan names and availability belong to each host and can change at any time - always confirm on the official page. 
