@@ -6,6 +6,7 @@
 # Cheap VPS: compare monthly prices without mixing currencies 
 
 For a fair first comparison, filter to active plans billed in the same currency and monthly unit. In our 2026-12-27 snapshot, 60 records met those filters across 7 providers. Check the official order page for term and tax before paying. 
+Our filter removes records that cannot be compared on the same unit. 
 
 ## Our observed monthly price ranges 
 
