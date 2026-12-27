@@ -1,5 +1,7 @@
+[Skip to content ](https://vpspriceradar.com/deal/cloudzy-64-gb-16-vcpu-1500-gb-nvme.html#main-content)
+
 [▮ VPS Deals ](https://vpspriceradar.com/index.html)
-[Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)
+[Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [Cloudzy ](https://vpspriceradar.com/provider/cloudzy.html) / 64 GB / 16 vCPU / 1500 GB NVMe 
 Cloudzy · 2026-12-27 
@@ -47,4 +49,6 @@ VPS Deals  · Live VPS prices, read straight from official host pages
 
 Independent price tracker. Prices, plan names and availability belong to each host and can change at any time - always confirm on the official page. 
 
-© 2026 VPS Deals · Site rules: .ilang/site.ilang
+© 2026 VPS Deals · Site rules: .ilang/site.ilang 
+
+[About ](https://vpspriceradar.com/about.html) · [Privacy policy ](https://vpspriceradar.com/privacy.html) · [Contact ](https://vpspriceradar.com/contact.html)

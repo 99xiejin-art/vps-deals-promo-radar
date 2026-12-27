@@ -27,17 +27,19 @@
 {{ jsonld }}
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="logo" href="{{ home_href }}"><span class="logo-mark">▮</span>{{ brand }}</a>
-    <nav>
+    <nav aria-label="Primary">
       <a href="{{ home_href }}">{{ nav_home }}</a>
       <a href="{{ root_href }}compare.html">{{ nav_compare }}</a>
       <a href="{{ root_href }}about.html">{{ nav_about }}</a>
+      <a href="{{ root_href }}contact.html">Contact</a>
     </nav>
   </div>
 </header>
-<main class="wrap">
+<main class="wrap" id="main-content">
 {{ body }}
 </main>
 <footer class="foot">
@@ -45,6 +47,7 @@
     <p><b>{{ brand }}</b> · {{ tagline }}</p>
     <p class="fine">{{ footer_independent }}</p>
     <p class="fine">© {{ year }} {{ brand }} · {{ footer_rules }}</p>
+    <p class="fine"><a href="{{ root_href }}about.html">About</a> · <a href="{{ root_href }}privacy.html">Privacy policy</a> · <a href="{{ root_href }}contact.html">Contact</a></p>
   </div>
 </footer>
 </body>

@@ -1,5 +1,7 @@
+[Skip to content ](https://vpspriceradar.com/deal/hostwinds-12-cpu-cpu-64-gb-ram-500-gb.html#main-content)
+
 [▮ VPS Deals ](https://vpspriceradar.com/index.html)
-[Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)
+[Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [Hostwinds ](https://vpspriceradar.com/provider/hostwinds.html) / 12 CPU CPU / 64 GB RAM / 500 GB 
 Hostwinds · 2026-12-27 
@@ -47,4 +49,6 @@ VPS Deals  · Live VPS prices, read straight from official host pages
 
 Independent price tracker. Prices, plan names and availability belong to each host and can change at any time - always confirm on the official page. 
 
-© 2026 VPS Deals · Site rules: .ilang/site.ilang
+© 2026 VPS Deals · Site rules: .ilang/site.ilang 
+
+[About ](https://vpspriceradar.com/about.html) · [Privacy policy ](https://vpspriceradar.com/privacy.html) · [Contact ](https://vpspriceradar.com/contact.html)

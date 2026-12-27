@@ -586,11 +586,28 @@ def build_about(cfg, doc) -> str:
     body = f'''<nav class="crumbs"><a href="index.html">{t("nav_home")}</a> / <span>{t("nav_about")}</span></nav>
 <h1>{t("about_h1")}</h1>
 <p class="lead">{t("about_p1")}</p>
+<section><h2>Who runs VPS Deals</h2><p>VPS Deals is maintained by JIUWEI. It helps readers compare VPS hosting plans using prices read from public provider pages. The site is independent of the providers it lists.</p>
+<p>For corrections or questions, visit the <a href="contact.html">contact page</a>.</p></section>
 <section><h2>{t("about_sources")}</h2><p>{t("about_sources_p", freq=cfg.update_hours)}</p>
 <p class="muted">{t("last_update_human", date=long_date(gen))}</p></section>
 <section><h2>{t("about_rules")}</h2><ul>{items}</ul></section>
 <section><p><a href="sitemap.xml">{t("about_sitemap")}</a> · <a href="feed.xml">{t("about_feed")}</a></p></section>'''
     return page(cfg, title, t("about_p1"), path, body, [], [("Home", ""), (t("nav_about"), path)])
+
+def build_contact(cfg) -> str:
+    body = '''<h1>Contact VPS Deals</h1>
+<p class="lead">Contact JIUWEI about price corrections, site feedback or privacy questions.</p>
+<section><h2>Email</h2><p>Write to <a href="mailto:99xiejin@gmail.com">99xiejin@gmail.com</a>. For a price correction, include the plan URL and the provider's pricing page so the listing can be checked.</p></section>'''
+    return page(cfg, "Contact VPS Deals", "Contact the maintainer of VPS Deals about corrections, feedback or privacy.", "contact.html", body)
+
+def build_privacy(cfg) -> str:
+    body = '''<h1>Privacy policy</h1>
+<p class="lead">This policy describes how VPS Deals handles information when you visit the site or contact its maintainer.</p>
+<section><h2>Website hosting</h2><p>The site is hosted on Cloudflare Pages. Hosting and network services may process request information such as IP addresses, browser details and requested URLs to deliver and secure pages. See <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a> for its handling of personal data.</p></section>
+<section><h2>Cookies and advertising</h2><p>The static pages do not set advertising cookies. VPS Deals plans to display third-party advertising. If advertising is enabled, ad providers may use cookies or similar technologies and process device or browsing information according to their policies. We will update this policy and provide any required consent controls before enabling advertising.</p></section>
+<section><h2>Messages you send</h2><p>If you email us, we use the information you provide to respond to your request. Avoid sending sensitive information. For privacy questions or requests, use the <a href="contact.html">contact page</a>.</p></section>
+<section><h2>External links</h2><p>Provider links lead to third-party websites with their own privacy policies. Review those policies before submitting information.</p></section>'''
+    return page(cfg, "Privacy policy | VPS Deals", "How VPS Deals handles hosting data, email and planned third-party advertising.", "privacy.html", body)
 
 
 def build_404(cfg) -> str:
@@ -652,7 +669,7 @@ def build(cfg, write=True) -> dict:
                 shutil.rmtree(d)
             elif d.exists():
                 d.unlink()
-        for stale in ("index.html", "compare.html", "about.html", "404.html", "sitemap.xml", "robots.txt", "feed.xml"):
+        for stale in ("index.html", "compare.html", "about.html", "contact.html", "privacy.html", "404.html", "sitemap.xml", "robots.txt", "feed.xml"):
             f = out / stale
             if f.exists():
                 f.unlink()
@@ -661,6 +678,8 @@ def build(cfg, write=True) -> dict:
     pages["index.html"] = build_home(cfg, doc, active, providers_by_name)
     pages["compare.html"] = build_compare(cfg, doc, active, providers_by_name)
     pages["about.html"] = build_about(cfg, doc)
+    pages["contact.html"] = build_contact(cfg)
+    pages["privacy.html"] = build_privacy(cfg)
     pages["404.html"] = build_404(cfg)
     # 厂商页：site.ilang 里每家都生成（没价也留页并说明）
     for p in cfg.providers:
@@ -691,7 +710,7 @@ def build(cfg, write=True) -> dict:
     (out / "data" / "offers.json").write_text(json.dumps(public_doc, ensure_ascii=False, indent=1), encoding="utf-8")
 
     gen = doc.get("generated_at") or ""
-    urls = [("", gen), ("compare.html", gen), ("about.html", gen)]
+    urls = [("", gen), ("compare.html", gen), ("about.html", gen), ("contact.html", gen), ("privacy.html", gen)]
     for p in cfg.providers:
         last = max([o.get("fetched_at", gen) for o in offers if o["provider"] == p.name] or [gen])
         urls.append((canonical_path(f"provider/{slug(p.name)}.html"), last))

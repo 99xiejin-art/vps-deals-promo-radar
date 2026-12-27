@@ -81,7 +81,13 @@ tbody tr:hover { background: #fafcfc; }
 .notes { margin: 18px 0; color: var(--muted); font-size: 14px; }
 .foot { border-top: 1px solid var(--line); background: var(--card); padding: 22px 0 30px; margin-top: 20px; }
 .foot p { margin: 4px 0; }
+.skip-link { position: absolute; left: 12px; top: -80px; padding: 10px 16px; background: var(--card); color: var(--ink); z-index: 10; }
+.skip-link:focus { top: 8px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 @media (max-width: 760px) {
+  .top .wrap { height: auto; min-height: 58px; flex-wrap: wrap; gap: 4px 16px; padding-top: 8px; padding-bottom: 8px; }
+  .top nav { flex-wrap: wrap; }
+  .top nav a { display: inline-flex; align-items: center; min-height: 36px; }
   .stats { grid-template-columns: repeat(2, 1fr); }
   .facts { grid-template-columns: 1fr; }
   .top nav { gap: 12px; font-size: 14px; }

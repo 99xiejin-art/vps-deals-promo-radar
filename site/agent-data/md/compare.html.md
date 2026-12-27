@@ -1,5 +1,7 @@
+[Skip to content ](https://vpspriceradar.com/compare.html#main-content)
+
 [▮ VPS Deals ](https://vpspriceradar.com/)
-[Home ](https://vpspriceradar.com/)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)
+[Home ](https://vpspriceradar.com/)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / Compare 
 
@@ -199,4 +201,6 @@ VPS Deals  · Live VPS prices, read straight from official host pages
 
 Independent price tracker. Prices, plan names and availability belong to each host and can change at any time - always confirm on the official page. 
 
-© 2026 VPS Deals · Site rules: .ilang/site.ilang
+© 2026 VPS Deals · Site rules: .ilang/site.ilang 
+
+[About ](https://vpspriceradar.com/about.html) · [Privacy policy ](https://vpspriceradar.com/privacy.html) · [Contact ](https://vpspriceradar.com/contact.html)
