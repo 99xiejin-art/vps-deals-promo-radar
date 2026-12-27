@@ -681,6 +681,17 @@ def build(cfg, write=True) -> dict:
     pages["contact.html"] = build_contact(cfg)
     pages["privacy.html"] = build_privacy(cfg)
     pages["404.html"] = build_404(cfg)
+    # Editorial guides are reviewed source files; include them in every rebuild.
+    guides = []
+    for guide_file in sorted((ROOT / "guides").glob("*.json")):
+        guide = json.loads(guide_file.read_text(encoding="utf-8"))
+        path = f'guides/{guide_file.stem}.html'
+        body = guide["body"].removeprefix('<main class="container">').removesuffix('</main>')
+        pages[path] = page(cfg, guide["title"], guide["description"], path, body)
+        guides.append((canonical_path(path), guide["date"]))
+    if guides:
+        links = "".join(f'<li><a href="/{h(path)}">{h(path.split("/")[-1].replace("-", " "))}</a></li>' for path, _ in guides)
+        pages["index.html"] = pages["index.html"].replace("</main>", f'<section><h2>VPS guides</h2><ul>{links}</ul></section></main>')
     # 厂商页：site.ilang 里每家都生成（没价也留页并说明）
     for p in cfg.providers:
         p_offers = [o for o in offers if o["provider"] == p.name]
@@ -716,6 +727,7 @@ def build(cfg, write=True) -> dict:
         urls.append((canonical_path(f"provider/{slug(p.name)}.html"), last))
     for o in deals:
         urls.append((canonical_path(deal_url(o)), o.get("fetched_at") or gen))
+    urls.extend(guides)
     pages["sitemap.xml"] = build_sitemap(cfg, urls)
     pages["robots.txt"] = build_robots(cfg)
     pages["feed.xml"] = build_feed(cfg, doc, active)
