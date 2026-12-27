@@ -20,6 +20,8 @@ LANG zh
   lunanode | https://www.lunanode.com | https://www.lunanode.com/pricing | parse:lunanode | affiliate:
   hostwinds | https://www.hostwinds.com | https://www.hostwinds.com/vps/linux | parse:hostwinds | affiliate:
 
+::RULE{affiliate_audit:2026-12-28 Hetzner referral discontinued; Cloudzy no public affiliate application found; LunaNode no public affiliate application found. Affiliate fields remain empty until approved links are issued.}
+
 ::MODULE{FIELDS|title:每条优惠提取什么}
   title price currency offer_url valid_until source_url fetched_at
 
