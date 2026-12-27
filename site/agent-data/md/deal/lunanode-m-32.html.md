@@ -1,0 +1,50 @@
+[▮ VPS Deals ](https://vpspriceradar.com/index.html)
+[Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)
+
+[Home ](https://vpspriceradar.com/index.html) / [LunaNode ](https://vpspriceradar.com/provider/lunanode.html) / m.32 
+LunaNode · 2026-12-27 
+
+# LunaNode m.32 
+
+$100 /mo 
+
+Listed price on the official page 
+
+[Open LunaNode official page ↗ ](https://dynamic.lunanode.com/signup)
+Prices checked 27 December 2026. 
+
+## What we read 
+
+Host [LunaNode ](https://vpspriceradar.com/provider/lunanode.html)
+
+Plan name m.32 
+
+Current listed price $100 per month 
+
+RAM 32 GB 
+
+CPU 8 vCPU 
+
+Storage 250 GB 
+
+Last checked 27 December 2026 
+
+First seen 23 December 2026 
+
+Source page [https://www.lunanode.com/pricing ](https://www.lunanode.com/pricing)
+
+## Price history 
+
+No change recorded yet. 
+
+## Other LunaNode plans 
+
+[s.4 $28/mo 4 GB · 6 vCPU · 70 GB ](https://vpspriceradar.com/deal/lunanode-s-4.html)[m.8 $28/mo 8 GB · 4 vCPU · 70 GB ](https://vpspriceradar.com/deal/lunanode-m-8.html)[c.2 $40/mo 10 GB · 2 vCPU · 200 GB ](https://vpspriceradar.com/deal/lunanode-c-2.html)[s.8 $56/mo 8 GB · 8 vCPU · 125 GB ](https://vpspriceradar.com/deal/lunanode-s-8.html)[m.16 $56/mo 16 GB · 6 vCPU · 125 GB ](https://vpspriceradar.com/deal/lunanode-m-16.html)[c.4 $80/mo 20 GB · 4 vCPU · 400 GB ](https://vpspriceradar.com/deal/lunanode-c-4.html)[s.16 $100/mo 16 GB · 10 vCPU · 250 GB ](https://vpspriceradar.com/deal/lunanode-s-16.html)[c.8 $160/mo 40 GB · 8 vCPU · 500 GB ](https://vpspriceradar.com/deal/lunanode-c-8.html)
+
+[All plans from LunaNode ](https://vpspriceradar.com/provider/lunanode.html)[Compare ](https://vpspriceradar.com/compare.html)
+
+VPS Deals  · Live VPS prices, read straight from official host pages 
+
+Independent price tracker. Prices, plan names and availability belong to each host and can change at any time - always confirm on the official page. 
+
+© 2026 VPS Deals · Site rules: .ilang/site.ilang

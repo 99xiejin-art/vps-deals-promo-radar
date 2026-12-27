@@ -1,0 +1,50 @@
+[▮ VPS Deals ](https://vpspriceradar.com/index.html)
+[Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)
+
+[Home ](https://vpspriceradar.com/index.html) / [LunaNode ](https://vpspriceradar.com/provider/lunanode.html) / c.2 
+LunaNode · 2026-12-27 
+
+# LunaNode c.2 
+
+$40 /mo 
+
+Listed price on the official page 
+
+[Open LunaNode official page ↗ ](https://dynamic.lunanode.com/signup)
+Prices checked 27 December 2026. 
+
+## What we read 
+
+Host [LunaNode ](https://vpspriceradar.com/provider/lunanode.html)
+
+Plan name c.2 
+
+Current listed price $40 per month 
+
+RAM 10 GB 
+
+CPU 2 vCPU 
+
+Storage 200 GB 
+
+Last checked 27 December 2026 
+
+First seen 23 December 2026 
+
+Source page [https://www.lunanode.com/pricing ](https://www.lunanode.com/pricing)
+
+## Price history 
+
+No change recorded yet. 
+
+## Other LunaNode plans 
+
+[s.1 $7/mo 1 GB · 2 vCPU · 20 GB ](https://vpspriceradar.com/deal/lunanode-s-1.html)[s.2 $14/mo 2 GB · 4 vCPU · 35 GB ](https://vpspriceradar.com/deal/lunanode-s-2.html)[m.4 $14/mo 4 GB · 2 vCPU · 35 GB ](https://vpspriceradar.com/deal/lunanode-m-4.html)[c.1 $20/mo 5 GB · 1 vCPU · 100 GB ](https://vpspriceradar.com/deal/lunanode-c-1.html)[s.4 $28/mo 4 GB · 6 vCPU · 70 GB ](https://vpspriceradar.com/deal/lunanode-s-4.html)[m.8 $28/mo 8 GB · 4 vCPU · 70 GB ](https://vpspriceradar.com/deal/lunanode-m-8.html)[s.8 $56/mo 8 GB · 8 vCPU · 125 GB ](https://vpspriceradar.com/deal/lunanode-s-8.html)[m.16 $56/mo 16 GB · 6 vCPU · 125 GB ](https://vpspriceradar.com/deal/lunanode-m-16.html)
+
+[All plans from LunaNode ](https://vpspriceradar.com/provider/lunanode.html)[Compare ](https://vpspriceradar.com/compare.html)
+
+VPS Deals  · Live VPS prices, read straight from official host pages 
+
+Independent price tracker. Prices, plan names and availability belong to each host and can change at any time - always confirm on the official page. 
+
+© 2026 VPS Deals · Site rules: .ilang/site.ilang

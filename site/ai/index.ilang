@@ -1,0 +1,8 @@
+::ILANG::v5.0
+::STATE{@SITE, name:VPS Deals, purpose:public VPS price lookup}
+::STATE{@SEARCH, method:GET, path:/api/search, query:q}
+::STATE{@RECORD, method:GET, path:/api/plans/{id}}
+::STATE{@MCP, endpoint:/mcp, transport:streamable-http}
+::RULE{answer:Preserve currency, billing period, source URL and checked date; cite the deal and official source}
+::BOUNDARY{never:invent missing prices or availability}
+::ILANG::COMPLETE::

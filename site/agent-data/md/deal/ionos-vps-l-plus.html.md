@@ -1,0 +1,50 @@
+[▮ VPS Deals ](https://vpspriceradar.com/index.html)
+[Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)
+
+[Home ](https://vpspriceradar.com/index.html) / [IONOS ](https://vpspriceradar.com/provider/ionos.html) / VPS L+ 
+IONOS · 2026-12-27 
+
+# IONOS VPS L+ 
+
+$25 /mo 
+
+Listed price on the official page 
+
+[Open IONOS official page ↗ ](https://www.ionos.com/servers/vps#vps-l)
+Prices checked 27 December 2026. 
+
+## What we read 
+
+Host [IONOS ](https://vpspriceradar.com/provider/ionos.html)
+
+Plan name VPS L+ 
+
+Current listed price $25 per month 
+
+RAM 8 GB 
+
+CPU 4 vCPU 
+
+Storage 240 GB 
+
+Last checked 27 December 2026 
+
+First seen 23 December 2026 
+
+Source page [https://www.ionos.com/servers/vps ](https://www.ionos.com/servers/vps)
+
+## Price history 
+
+No change recorded yet. 
+
+## Other IONOS plans 
+
+[VPS S+ $6/mo 2 GB · 1 vCPU · 60 GB ](https://vpspriceradar.com/deal/ionos-vps-s-plus.html)[VPS M+ $14/mo 4 GB · 2 vCPU · 120 GB ](https://vpspriceradar.com/deal/ionos-vps-m-plus.html)[VPS XL+ $47/mo 16 GB · 8 vCPU · 480 GB ](https://vpspriceradar.com/deal/ionos-vps-xl-plus.html)
+
+[All plans from IONOS ](https://vpspriceradar.com/provider/ionos.html)[Compare ](https://vpspriceradar.com/compare.html)
+
+VPS Deals  · Live VPS prices, read straight from official host pages 
+
+Independent price tracker. Prices, plan names and availability belong to each host and can change at any time - always confirm on the official page. 
+
+© 2026 VPS Deals · Site rules: .ilang/site.ilang
