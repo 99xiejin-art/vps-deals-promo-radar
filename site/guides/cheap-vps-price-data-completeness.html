@@ -3,6 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+if (location.hostname === 'vps-price-radar.pages.dev') {
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-MV10648WTW');
+  var analyticsScript = document.createElement('script');
+  analyticsScript.async = true;
+  analyticsScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-MV10648WTW';
+  document.head.appendChild(analyticsScript);
+}
+</script>
 <title>Cheap VPS data: how complete are our price records?</title>
 <meta name="description" content="An audit of VPS price record coverage, including missing specifications, contract terms and tax notes by provider.">
 <link rel="canonical" href="https://vpspriceradar.com/guides/cheap-vps-price-data-completeness">

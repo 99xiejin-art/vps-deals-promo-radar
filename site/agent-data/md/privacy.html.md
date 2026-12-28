@@ -11,6 +11,10 @@ This policy describes how VPS Deals handles information when you visit the site 
 
 The site is hosted on Cloudflare Pages. Hosting and network services may process request information such as IP addresses, browser details and requested URLs to deliver and secure pages. See [Cloudflare's privacy policy ](https://www.cloudflare.com/privacypolicy/) for its handling of personal data. 
 
+## Google Analytics 
+
+On vps-price-radar.pages.dev we use Google Analytics to understand site traffic and interactions. Google may process usage information, device and browser details and online identifiers, and use cookies such as _ga. See [Google's privacy policy ](https://policies.google.com/privacy) and [Google's opt-out browser add-on ](https://tools.google.com/dlpage/gaoptout). 
+
 ## Cookies and advertising 
 
 The static pages do not set advertising cookies. VPS Deals plans to display third-party advertising. If advertising is enabled, ad providers may use cookies or similar technologies and process device or browsing information according to their policies. We will update this policy and provide any required consent controls before enabling advertising. 
