@@ -94,3 +94,17 @@ tbody tr:hover { background: #fafcfc; }
   th, td { padding: 9px 10px; }
   .deal-price .price-main { font-size: 36px; }
 }
+
+.data-guide { max-width: 74ch; }
+.data-guide p { line-height: 1.65; }
+.data-guide h2 { margin-top: 1.7em; }
+.data-guide .coverage-figure { margin: 1.5rem 0; padding: 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+.data-guide .coverage-figure svg { display: block; width: 100%; max-width: 560px; height: auto; }
+.data-guide figcaption, .data-guide caption { text-align: left; padding: 0.65rem 0; font-size: 0.95rem; }
+.data-guide caption { padding-left: 0.75rem; font-weight: 700; }
+.data-guide .table-wrap { margin: 1rem 0; }
+.data-guide .table-wrap:focus-visible { outline-offset: 2px; }
+@media (max-width: 480px) {
+  .data-guide .coverage-figure { padding: 0.65rem; }
+  .data-guide th, .data-guide td { padding: 0.5rem; }
+}
