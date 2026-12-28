@@ -23,7 +23,7 @@ assert.match(html.headers.get("Content-Type"),/text\/html/);
 assert.match(html.headers.get("Link"),/api-catalog/);
 const md=await get("/",{Accept:"text/markdown"});
 assert.match(md.headers.get("Content-Type"),/text\/markdown/);
-assert.match(await md.text(),/VPS deals/);
+assert.match(await md.text(),/Cheap VPS Deals/);
 assert.match((await get("/")).headers.get("Content-Type"),/text\/html/);
 const result=await (await get("/api/search?q=cloudzy")).json();
 assert.ok(result.results.length);
