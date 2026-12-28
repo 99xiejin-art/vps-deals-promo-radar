@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [Hetzner ](https://vpspriceradar.com/provider/hetzner.html) / CPX62 
-Hetzner · 2026-12-27 
+Hetzner · 2026-12-28 
 
 # Hetzner CPX62 
 
@@ -13,7 +13,7 @@ Hetzner · 2026-12-27
 Listed price on the official page 
 
 [Open Hetzner official page ↗ ](https://console.hetzner.com/create/server?type=cpx62&useIPv4=true&useIPv6=false&usePrivateNet=false&location=hel1)
-Prices checked 27 December 2026. USD prices are the host's own listed price. Other currencies are shown as billed; the USD figure in brackets is a reference conversion at the stored rate, not the amount you will be charged. 
+Prices checked 28 December 2026. USD prices are the host's own listed price. Other currencies are shown as billed; the USD figure in brackets is a reference conversion at the stored rate, not the amount you will be charged. 
 
 ## What we read 
 
@@ -23,7 +23,7 @@ Plan name CPX62
 
 Current listed price €110.99 per month 
 
-Last checked 27 December 2026 
+Last checked 28 December 2026 
 
 First seen 23 December 2026 
 

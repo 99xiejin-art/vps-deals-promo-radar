@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [Cloudzy ](https://vpspriceradar.com/provider/cloudzy.html) / 12 GB / 4 vCPU / 300 GB NVMe 
-Cloudzy · 2026-12-27 
+Cloudzy · 2026-12-28 
 
 # Cloudzy 12 GB / 4 vCPU / 300 GB NVMe 
 
@@ -13,7 +13,7 @@ $34.98 /mo
 Listed price on the official page 
 
 [Open Cloudzy official page ↗ ](https://cloudzy.com/pricing/#vps)
-Prices checked 27 December 2026. 
+Prices checked 28 December 2026. 
 
 ## What we read 
 
@@ -29,7 +29,7 @@ CPU 4 vCPU
 
 Storage 300 GB NVMe 
 
-Last checked 27 December 2026 
+Last checked 28 December 2026 
 
 First seen 23 December 2026 
 

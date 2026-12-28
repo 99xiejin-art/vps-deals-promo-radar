@@ -7,7 +7,7 @@
 
 # Hostwinds VPS plans 
 
-Hostwinds VPS plans read from the official pricing page on 27 December 2026. 10 plans with a listed price. The official page is always the source of truth. 
+Hostwinds VPS plans read from the official pricing page on 28 December 2026. 10 plans with a listed price. The official page is always the source of truth. 
 
 [Official source page ↗ ](https://www.hostwinds.com)
 

@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [LunaNode ](https://vpspriceradar.com/provider/lunanode.html) / m.32 
-LunaNode · 2026-12-27 
+LunaNode · 2026-12-28 
 
 # LunaNode m.32 
 
@@ -13,7 +13,7 @@ $100 /mo
 Listed price on the official page 
 
 [Open LunaNode official page ↗ ](https://dynamic.lunanode.com/signup)
-Prices checked 27 December 2026. 
+Prices checked 28 December 2026. 
 
 ## What we read 
 
@@ -29,7 +29,7 @@ CPU 8 vCPU
 
 Storage 250 GB 
 
-Last checked 27 December 2026 
+Last checked 28 December 2026 
 
 First seen 23 December 2026 
 

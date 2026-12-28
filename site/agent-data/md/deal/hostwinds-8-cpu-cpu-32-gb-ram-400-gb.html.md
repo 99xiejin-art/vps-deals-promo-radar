@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [Hostwinds ](https://vpspriceradar.com/provider/hostwinds.html) / 8 CPU CPU / 32 GB RAM / 400 GB 
-Hostwinds · 2026-12-27 
+Hostwinds · 2026-12-28 
 
 # Hostwinds 8 CPU CPU / 32 GB RAM / 400 GB 
 
@@ -13,7 +13,7 @@ $146.24 /mo
 Listed price on the official page 
 
 [Open Hostwinds official page ↗ ](https://clients.hostwinds.com/buycloud/394)
-Prices checked 27 December 2026. 
+Prices checked 28 December 2026. 
 
 ## What we read 
 
@@ -29,7 +29,7 @@ CPU 8 CPU
 
 Storage 400 GB 
 
-Last checked 27 December 2026 
+Last checked 28 December 2026 
 
 First seen 23 December 2026 
 

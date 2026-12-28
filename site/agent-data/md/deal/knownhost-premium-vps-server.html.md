@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [KnownHost ](https://vpspriceradar.com/provider/knownhost.html) / Premium VPS Server 
-KnownHost · 2026-12-27 
+KnownHost · 2026-12-28 
 
 # KnownHost Premium VPS Server From 
 
@@ -13,7 +13,7 @@ $113.25 /mo
 Listed price on the official page 
 
 [Open KnownHost official page ↗ ](https://my.knownhost.com/order/main/packages/managed-nvme-vps/?group_id=49&pricing_id=1019)
-Prices checked 27 December 2026. 
+Prices checked 28 December 2026. 
 
 ## What we read 
 
@@ -29,7 +29,7 @@ CPU 10 vCPU
 
 Storage 350 GB 
 
-Last checked 27 December 2026 
+Last checked 28 December 2026 
 
 First seen 23 December 2026 
 
