@@ -6,7 +6,7 @@
 [Home ](https://vpspriceradar.com/index.html) / [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) / VPS Sun + 
 AccuWeb Hosting · 2026-12-28 
 
-# AccuWeb Hosting VPS Sun + New 
+# AccuWeb Hosting VPS Sun + 
 
 $63.99 /mo 
 
