@@ -347,8 +347,9 @@ def build_home(cfg, doc, active, providers_by_name) -> str:
         f' <span>{sum(1 for o in active if o["provider"] == p.name)}</span></a>' for p in cfg.providers)
     body = f'''<section class="hero">
 <p class="eyebrow">{h(cfg.niche)} · {h(long_date(gen))}</p>
-<h1>{t("hero_h1")}</h1>
-<p class="lead">{t("hero_p", freq=cfg.update_hours)}</p>
+<h1>Cheap VPS Deals</h1>
+<p class="lead">Cheap VPS Deals helps you compare cheap VPS hosting options. {t("hero_p", freq=cfg.update_hours)}</p>
+<p>When choosing a cheap VPS server, you can compare affordable VPS plans from cheap VPS providers.</p>
 <p class="asof">{t("asof", date=long_date(gen))}</p>
 <div class="cta-row"><a class="btn" href="#table">{t("hero_cta")}</a><a class="btn ghost" href="compare.html">{t("hero_cta2")}</a></div>
 </section>
@@ -363,7 +364,7 @@ def build_home(cfg, doc, active, providers_by_name) -> str:
         "itemListElement": [{"@type": "ListItem", "position": i, "url": f'{cfg.base_url}/{canonical_path(deal_url(o))}', "name": f'{o["title"]} - {money(o["price"], o["currency"])}/mo'}
                             for i, o in enumerate(active[:limit], 1)],
     }
-    title = f'{brand_name(cfg)}: VPS deals & live host prices - {month_year(gen)}'
+    title = 'Cheap VPS Deals | VPS Price Radar'
     desc = t("hero_p", freq=cfg.update_hours)
     extra = '<script type="application/ld+json">' + json.dumps({
         "@context": "https://schema.org", "@type": "WebSite", "name": brand_name(cfg), "url": f"{cfg.base_url}/",
