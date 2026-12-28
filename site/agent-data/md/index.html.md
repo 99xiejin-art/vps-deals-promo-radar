@@ -5,9 +5,11 @@
 
 vps主机 · 28 December 2026 
 
-# VPS deals that update themselves 
+# Cheap VPS Deals 
 
-Every price on this site is read directly from the host's own public pricing page by an automated pipeline that runs every 6 hours. No invented discounts, no stale estimates: if a price cannot be read, the plan is not listed. 
+Cheap VPS Deals helps you compare cheap VPS hosting options. Every price on this site is read directly from the host's own public pricing page by an automated pipeline that runs every 6 hours. No invented discounts, no stale estimates: if a price cannot be read, the plan is not listed. 
+
+When choosing a cheap VPS server, you can compare affordable VPS plans from cheap VPS providers. 
 
 Prices checked 28 December 2026 
 
