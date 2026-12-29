@@ -23,7 +23,7 @@ Plan name VPS Peak
 
 Current listed price $9.99 per month 
 
-Offer valid until 2027-03-30 
+Offer valid until 2027-03-31 
 
 Last checked 29 December 2026 
 
