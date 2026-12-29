@@ -689,7 +689,21 @@ def build(cfg, write=True) -> dict:
         guide = json.loads(guide_file.read_text(encoding="utf-8"))
         path = f'guides/{guide_file.stem}.html'
         body = guide["body"].removeprefix('<main class="container">').removesuffix('</main>')
-        pages[path] = page(cfg, guide["title"], guide["description"], path, body)
+        # Skip offscreen layout and painting on the storage comparison guide.
+        # Keep the table and figures in the document for keyboard and search access.
+        guide_head = ""
+        if guide_file.stem == "cheap-vps-storage-type-prices":
+            guide_head = """<style>
+.data-guide > .table-wrap {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 260px;
+}
+.data-guide > .coverage-figure ~ .coverage-figure {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 200px;
+}
+</style>"""
+        pages[path] = page(cfg, guide["title"], guide["description"], path, body, extra_head=guide_head)
         guides.append((canonical_path(path), guide["date"]))
     if guides:
         links = "".join(f'<li><a href="/{h(path)}">{h(path.split("/")[-1].replace("-", " "))}</a></li>' for path, _ in guides)
