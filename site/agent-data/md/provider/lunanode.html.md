@@ -7,7 +7,7 @@
 
 # LunaNode VPS plans 
 
-LunaNode VPS plans read from the official pricing page on 28 December 2026. 19 plans with a listed price. The official page is always the source of truth. 
+LunaNode VPS plans read from the official pricing page on 29 December 2026. 19 plans with a listed price. The official page is always the source of truth. 
 
 [Official source page ↗ ](https://www.lunanode.com)
 

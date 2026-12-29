@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [OVHcloud ](https://vpspriceradar.com/provider/ovhcloud.html) / VPS-4 
-OVHcloud · 2026-12-28 
+OVHcloud · 2026-12-29 
 
 # OVHcloud VPS-4 From 
 
@@ -13,7 +13,7 @@ $23.37 /mo
 Listed price on the official page 
 
 [Open OVHcloud official page ↗ ](https://www.ovhcloud.com/en/vps/configurator/?planCode=vps-2027-model4)
-Prices checked 28 December 2026. 
+Prices checked 29 December 2026. 
 
 ## What we read 
 
@@ -29,7 +29,7 @@ CPU 8 vCPU
 
 Storage 200 GB SSD NVMe 
 
-Last checked 28 December 2026 
+Last checked 29 December 2026 
 
 First seen 23 December 2026 
 

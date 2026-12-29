@@ -19,7 +19,7 @@ For corrections or questions, visit the [contact page ](https://vpspriceradar.co
 
 A deterministic Python pipeline fetches each host's public pricing page every 6 hours from GitHub Actions, parses the plans it can verify from the server-rendered page, and rebuilds this static site. No AI model runs at build time, no API keys are used, and nothing is scraped from behind a login. 
 
-Last pipeline run: 28 December 2026 
+Last pipeline run: 29 December 2026 
 
 ## What we will never do 
 

@@ -7,45 +7,35 @@
 
 # AccuWeb Hosting VPS plans 
 
-AccuWeb Hosting VPS plans read from the official pricing page on 28 December 2026. 8 plans with a listed price. The official page is always the source of truth. 
+AccuWeb Hosting VPS plans read from the official pricing page on 29 December 2026. 0 plans with a listed price. The official page is always the source of truth. 
 
 [Official source page ↗ ](https://www.accuwebhosting.com)
 
- | #  | Plan  | Price  | USD  | 
+No verified price right now: the pipeline could not read a server-rendered price on the host's page, so nothing is shown rather than a guess. This page is kept on purpose. 
 
- | 1  | [VPS Edge ](https://vpspriceradar.com/deal/accuwebhosting-vps-edge.html)
+## Earlier listings 
 
- | $4.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-edge)
+- VPS Edge — $4.99/mo No longer listed No longer listed 
 
- | 2  | [VPS Peak ](https://vpspriceradar.com/deal/accuwebhosting-vps-peak.html)
+- VPS Peak — $9.99/mo No longer listed No longer listed 
 
- | $9.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-peak)
+- VPS Earth + — $15.99/mo No longer listed No longer listed 
 
- | 3  | [VPS Earth + ](https://vpspriceradar.com/deal/accuwebhosting-vps-earth-plus.html)
+- VPS Power — $19.99/mo No longer listed No longer listed 
 
- | $15.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-earth)
+- VPS Saturn + — $31.99/mo No longer listed No longer listed 
 
- | 4  | [VPS Power ](https://vpspriceradar.com/deal/accuwebhosting-vps-power.html)
+- VPS Supreme — $39.99/mo No longer listed No longer listed 
 
- | $19.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-power)
+- VPS Sun + — $63.99/mo No longer listed No longer listed 
 
- | 5  | [VPS Saturn + ](https://vpspriceradar.com/deal/accuwebhosting-vps-saturn-plus.html)
+- VPS Galaxy + — $139.99/mo No longer listed No longer listed 
 
- | $31.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-saturn)
+What the pipeline saw 
 
- | 6  | [VPS Supreme ](https://vpspriceradar.com/deal/accuwebhosting-vps-supreme.html)
+- accuweb: 页面里没有 Offer 结构化数据（价格可能改成 JS 渲染了） 
 
- | $39.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-supreme)
-
- | 7  | [VPS Sun + ](https://vpspriceradar.com/deal/accuwebhosting-vps-sun-plus.html)
-
- | $63.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-sun)
-
- | 8  | [VPS Galaxy + ](https://vpspriceradar.com/deal/accuwebhosting-vps-galaxy-plus.html)
-
- | $139.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-galaxy)
-
-USD prices are the host's own listed price. Other currencies are shown as billed; the USD figure in brackets is a reference conversion at the stored rate, not the amount you will be charged. Some European hosts show prices including or excluding VAT - the host's note is shown next to the price where we could read it. 
+- 这条暂无可用价格：页面这次没有核实出任何服务端渲染的当期售价（没有用估算值填充） 
 
 [Compare with other hosts ](https://vpspriceradar.com/compare.html)
 

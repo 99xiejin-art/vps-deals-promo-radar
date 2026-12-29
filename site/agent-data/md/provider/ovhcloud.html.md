@@ -7,7 +7,7 @@
 
 # OVHcloud VPS plans 
 
-OVHcloud VPS plans read from the official pricing page on 28 December 2026. 4 plans with a listed price. The official page is always the source of truth. 
+OVHcloud VPS plans read from the official pricing page on 29 December 2026. 4 plans with a listed price. The official page is always the source of truth. 
 
 [Official source page ↗ ](https://www.ovhcloud.com)
 

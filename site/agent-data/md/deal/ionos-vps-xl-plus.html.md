@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [IONOS ](https://vpspriceradar.com/provider/ionos.html) / VPS XL+ 
-IONOS · 2026-12-28 
+IONOS · 2026-12-29 
 
 # IONOS VPS XL+ 
 
@@ -13,7 +13,7 @@ $47 /mo
 Listed price on the official page 
 
 [Open IONOS official page ↗ ](https://www.ionos.com/servers/vps#vps-xl)
-Prices checked 28 December 2026. 
+Prices checked 29 December 2026. 
 
 ## What we read 
 
@@ -29,7 +29,7 @@ CPU 8 vCPU
 
 Storage 480 GB 
 
-Last checked 28 December 2026 
+Last checked 29 December 2026 
 
 First seen 23 December 2026 
 
