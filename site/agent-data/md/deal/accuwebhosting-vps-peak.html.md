@@ -4,16 +4,16 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) / VPS Peak 
-AccuWeb Hosting · 2026-12-28 
+AccuWeb Hosting · 2026-12-29 
 
-# AccuWeb Hosting VPS Peak 
+# AccuWeb Hosting VPS Peak New 
 
 $9.99 /mo 
 
 Listed price on the official page 
 
 [Open AccuWeb Hosting official page ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-peak)
-Prices checked 28 December 2026. 
+Prices checked 29 December 2026. 
 
 ## What we read 
 
@@ -25,9 +25,9 @@ Current listed price $9.99 per month
 
 Offer valid until 2027-03-30 
 
-Last checked 28 December 2026 
+Last checked 29 December 2026 
 
-First seen 28 December 2026 
+First seen 29 December 2026 
 
 Source page [https://www.accuwebhosting.com/vps-hosting ](https://www.accuwebhosting.com/vps-hosting)
 
