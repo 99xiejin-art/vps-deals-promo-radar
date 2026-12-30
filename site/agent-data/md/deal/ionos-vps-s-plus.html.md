@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [IONOS ](https://vpspriceradar.com/provider/ionos.html) / VPS S+ 
-IONOS · 2026-12-29 
+IONOS · 2026-12-30 
 
 # IONOS VPS S+ 
 
@@ -13,7 +13,7 @@ $6 /mo
 Listed price on the official page 
 
 [Open IONOS official page ↗ ](https://www.ionos.com/servers/vps#vps-s)
-Prices checked 29 December 2026. 
+Prices checked 30 December 2026. 
 
 ## What we read 
 
@@ -29,7 +29,7 @@ CPU 1 vCPU
 
 Storage 60 GB 
 
-Last checked 29 December 2026 
+Last checked 30 December 2026 
 
 First seen 23 December 2026 
 
