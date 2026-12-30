@@ -23,7 +23,7 @@ Plan name VPS Supreme
 
 Current listed price $39.99 per month 
 
-Offer valid until 2027-03-31 
+Offer valid until 2027-04-01 
 
 Last checked 30 December 2026 
 
