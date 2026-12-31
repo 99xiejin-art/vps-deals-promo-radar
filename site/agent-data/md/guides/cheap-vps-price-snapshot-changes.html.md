@@ -3,15 +3,15 @@
 [▮ VPS Deals ](https://vpspriceradar.com/index.html)
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
-# Did cheap VPS prices change overnight? 
+# Cheap VPS prices, Dec 30–31: 91 matched, none changed 
 
-Between the December 30 and 31 snapshots, 91 active monthly records matched by key and 0 changed price. 0 appeared and 0 disappeared from the selected records. This comparison covers the sampled times only. 
+We compared the December 30, 2026 (00:37 UTC) and December 31, 2026 (00:36 UTC) snapshots. All 91 active monthly VPS records matched by key, and all 91 had the same listed price. None changed price, appeared or disappeared. This comparison covers the sampled times only. 
 Price changes among records with the same key in both snapshots. 
 
 ## Matched records by provider 
 
 Active monthly records in the two snapshots 
- | Provider  | Earlier  | Later  | Matched  | Price changes 
+ | Provider  | Dec 30  | Dec 31  | Matched  | Price changes 
 
  | accuwebhosting  | 8  | 8  | 8  | 0 
 
