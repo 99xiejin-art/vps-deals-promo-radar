@@ -23,7 +23,7 @@ Plan name VPS Sun +
 
 Current listed price $63.99 per month 
 
-Offer valid until 2027-04-01 
+Offer valid until 2027-04-02 
 
 Last checked 31 December 2026 
 
