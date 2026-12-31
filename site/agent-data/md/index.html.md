@@ -67,21 +67,21 @@ Prices checked 31 December 2026
 2 GB · 1 vCPU · 20 GB 
  | [LunaNode ](https://vpspriceradar.com/provider/lunanode.html) | $7 /mo  |  | [View on official site ↗ ](https://dynamic.lunanode.com/signup)
 
- | 10  | [1 CPU CPU / 1 GB RAM / 30 GB ](https://vpspriceradar.com/deal/hostwinds-1-cpu-cpu-1-gb-ram-30-gb.html)
-1 GB · 1 CPU · 30 GB 
- | [Hostwinds ](https://vpspriceradar.com/provider/hostwinds.html) | $7.14 /mo  |  | [View on official site ↗ ](https://clients.hostwinds.com/buycloud/373)
-
- | 11  | [2 GB / 1 vCPU / 60 GB NVMe ](https://vpspriceradar.com/deal/cloudzy-2-gb-1-vcpu-60-gb-nvme.html)
+ | 10  | [2 GB / 1 vCPU / 60 GB NVMe ](https://vpspriceradar.com/deal/cloudzy-2-gb-1-vcpu-60-gb-nvme.html)
 2 GB DDR5 · 1 vCPU · 60 GB NVMe 
  | [Cloudzy ](https://vpspriceradar.com/provider/cloudzy.html) | $7.48 /mo  |  | [View on official site ↗ ](https://cloudzy.com/pricing/#vps)
 
- | 12  | [VPS-2 ](https://vpspriceradar.com/deal/ovhcloud-vps-2.html)From 
+ | 11  | [VPS-2 ](https://vpspriceradar.com/deal/ovhcloud-vps-2.html)From 
 8 GB · 4 vCPU · 75 GB SSD NVMe 
  | [OVHcloud ](https://vpspriceradar.com/provider/ovhcloud.html) | $8.5 /mo  |  | [View on official site ↗ ](https://www.ovhcloud.com/en/vps/configurator/?planCode=vps-2027-model2)
 
- | 13  | [VPS Peak ](https://vpspriceradar.com/deal/accuwebhosting-vps-peak.html)
+ | 12  | [VPS Peak ](https://vpspriceradar.com/deal/accuwebhosting-vps-peak.html)
 
  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $9.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-peak)
+
+ | 13  | [1 CPU CPU / 1 GB RAM / 30 GB ](https://vpspriceradar.com/deal/hostwinds-1-cpu-cpu-1-gb-ram-30-gb.html)
+1 GB · 1 CPU · 30 GB 
+ | [Hostwinds ](https://vpspriceradar.com/provider/hostwinds.html) | $10.99 /mo  |  | [View on official site ↗ ](https://clients.hostwinds.com/buycloud/373)
 
  | 14  | [VPS-3 ](https://vpspriceradar.com/deal/ovhcloud-vps-3.html)From 
 12 GB · 6 vCPU · 100 GB SSD NVMe 
@@ -99,25 +99,25 @@ Prices checked 31 December 2026
 4 GB · 2 vCPU · 35 GB 
  | [LunaNode ](https://vpspriceradar.com/provider/lunanode.html) | $14 /mo  |  | [View on official site ↗ ](https://dynamic.lunanode.com/signup)
 
- | 18  | [1 CPU CPU / 2 GB RAM / 50 GB ](https://vpspriceradar.com/deal/hostwinds-1-cpu-cpu-2-gb-ram-50-gb.html)
-2 GB · 1 CPU · 50 GB 
- | [Hostwinds ](https://vpspriceradar.com/provider/hostwinds.html) | $14.29 /mo  |  | [View on official site ↗ ](https://clients.hostwinds.com/buycloud/376)
-
- | 19  | [4 GB / 2 vCPU / 120 GB NVMe ](https://vpspriceradar.com/deal/cloudzy-4-gb-2-vcpu-120-gb-nvme.html)
+ | 18  | [4 GB / 2 vCPU / 120 GB NVMe ](https://vpspriceradar.com/deal/cloudzy-4-gb-2-vcpu-120-gb-nvme.html)
 4 GB DDR5 Popular · 2 vCPU · 120 GB NVMe 
  | [Cloudzy ](https://vpspriceradar.com/provider/cloudzy.html) | $14.48 /mo  |  | [View on official site ↗ ](https://cloudzy.com/pricing/#vps)
 
- | 20  | [VPS Earth + ](https://vpspriceradar.com/deal/accuwebhosting-vps-earth-plus.html)
+ | 19  | [VPS Earth + ](https://vpspriceradar.com/deal/accuwebhosting-vps-earth-plus.html)
 
  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $15.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-earth)
 
- | 21  | [VPS Power ](https://vpspriceradar.com/deal/accuwebhosting-vps-power.html)
+ | 20  | [VPS Power ](https://vpspriceradar.com/deal/accuwebhosting-vps-power.html)
 
  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $19.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-power)
 
- | 22  | [c.1 ](https://vpspriceradar.com/deal/lunanode-c-1.html)
+ | 21  | [c.1 ](https://vpspriceradar.com/deal/lunanode-c-1.html)
 5 GB · 1 vCPU · 100 GB 
  | [LunaNode ](https://vpspriceradar.com/provider/lunanode.html) | $20 /mo  |  | [View on official site ↗ ](https://dynamic.lunanode.com/signup)
+
+ | 22  | [1 CPU CPU / 2 GB RAM / 50 GB ](https://vpspriceradar.com/deal/hostwinds-1-cpu-cpu-2-gb-ram-50-gb.html)
+2 GB · 1 CPU · 50 GB 
+ | [Hostwinds ](https://vpspriceradar.com/provider/hostwinds.html) | $21.99 /mo  |  | [View on official site ↗ ](https://clients.hostwinds.com/buycloud/376)
 
  | 23  | [VPS-4 ](https://vpspriceradar.com/deal/ovhcloud-vps-4.html)From 
 24 GB · 8 vCPU · 200 GB SSD NVMe 
@@ -127,29 +127,29 @@ Prices checked 31 December 2026
 8 GB · 4 vCPU · 240 GB 
  | [IONOS ](https://vpspriceradar.com/provider/ionos.html) | $25 /mo  |  | [View on official site ↗ ](https://www.ionos.com/servers/vps#vps-l)
 
- | 25  | [2 CPU CPU / 4 GB RAM / 75 GB ](https://vpspriceradar.com/deal/hostwinds-2-cpu-cpu-4-gb-ram-75-gb.html)
-4 GB · 2 CPU · 75 GB 
- | [Hostwinds ](https://vpspriceradar.com/provider/hostwinds.html) | $25.99 /mo  |  | [View on official site ↗ ](https://clients.hostwinds.com/buycloud/379)
-
- | 26  | [8 GB / 4 vCPU / 240 GB NVMe ](https://vpspriceradar.com/deal/cloudzy-8-gb-4-vcpu-240-gb-nvme.html)
+ | 25  | [8 GB / 4 vCPU / 240 GB NVMe ](https://vpspriceradar.com/deal/cloudzy-8-gb-4-vcpu-240-gb-nvme.html)
 8 GB DDR5 · 4 vCPU · 240 GB NVMe 
  | [Cloudzy ](https://vpspriceradar.com/provider/cloudzy.html) | $26.48 /mo  |  | [View on official site ↗ ](https://cloudzy.com/pricing/#vps)
 
- | 27  | [s.4 ](https://vpspriceradar.com/deal/lunanode-s-4.html)
+ | 26  | [s.4 ](https://vpspriceradar.com/deal/lunanode-s-4.html)
 4 GB · 6 vCPU · 70 GB 
  | [LunaNode ](https://vpspriceradar.com/provider/lunanode.html) | $28 /mo  |  | [View on official site ↗ ](https://dynamic.lunanode.com/signup)
 
- | 28  | [m.8 ](https://vpspriceradar.com/deal/lunanode-m-8.html)
+ | 27  | [m.8 ](https://vpspriceradar.com/deal/lunanode-m-8.html)
 8 GB · 4 vCPU · 70 GB 
  | [LunaNode ](https://vpspriceradar.com/provider/lunanode.html) | $28 /mo  |  | [View on official site ↗ ](https://dynamic.lunanode.com/signup)
 
- | 29  | [VPS Saturn + ](https://vpspriceradar.com/deal/accuwebhosting-vps-saturn-plus.html)
+ | 28  | [VPS Saturn + ](https://vpspriceradar.com/deal/accuwebhosting-vps-saturn-plus.html)
 
  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $31.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-saturn)
 
- | 30  | [2 CPU CPU / 6 GB RAM / 100 GB ](https://vpspriceradar.com/deal/hostwinds-2-cpu-cpu-6-gb-ram-100-gb.html)
-6 GB · 2 CPU · 100 GB 
- | [Hostwinds ](https://vpspriceradar.com/provider/hostwinds.html) | $33.14 /mo  |  | [View on official site ↗ ](https://clients.hostwinds.com/buycloud/382)
+ | 29  | [12 GB / 4 vCPU / 300 GB NVMe ](https://vpspriceradar.com/deal/cloudzy-12-gb-4-vcpu-300-gb-nvme.html)
+12 GB DDR5 · 4 vCPU · 300 GB NVMe 
+ | [Cloudzy ](https://vpspriceradar.com/provider/cloudzy.html) | $34.98 /mo  |  | [View on official site ↗ ](https://cloudzy.com/pricing/#vps)
+
+ | 30  | [VPS Supreme ](https://vpspriceradar.com/deal/accuwebhosting-vps-supreme.html)
+
+ | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $39.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-supreme)
 
 USD prices are the host's own listed price. Other currencies are shown as billed; the USD figure in brackets is a reference conversion at the stored rate, not the amount you will be charged. Some European hosts show prices including or excluding VAT - the host's note is shown next to the price where we could read it. 
 
