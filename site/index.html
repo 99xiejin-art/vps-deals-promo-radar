@@ -54,23 +54,17 @@ if (location.hostname === 'vps-price-radar.pages.dev') {
 </header>
 <main class="wrap" id="main-content">
 <section class="hero">
-<p class="eyebrow">vps主机 · 31 December 2026</p>
-<h1>Cheap VPS Deals</h1>
-<p class="lead">Cheap VPS Deals helps you compare cheap VPS hosting options. Every price on this site is read directly from the host's own public pricing page by an automated pipeline that runs every 6 hours. No invented discounts, no stale estimates: if a price cannot be read, the plan is not listed.</p>
-<p>When choosing a cheap VPS server, you can compare affordable VPS plans from cheap VPS providers.</p>
-<p class="asof">Prices checked 31 December 2026</p>
-<div class="cta-row"><a class="btn" href="#table">See today's cheapest plans</a><a class="btn ghost" href="compare.html">Compare all providers</a></div>
+<div class="hero-copy"><p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> VPS PRICE TRACKER</p>
+<h1>Compare VPS prices from official host pages</h1>
+<p class="lead">Current plans and prices, checked every 6 hours. If a price cannot be verified on a public provider page, it is not listed.</p>
+<div class="hero-meta"><p class="asof">Prices checked 31 December 2026</p><a href="compare.html" class="btn ghost">Compare all providers <span aria-hidden="true">↗</span></a></div></div>
+<div class="hero-summary" aria-label="Price tracker summary"><div><strong>83</strong><span>verified prices</span></div><div><strong>9</strong><span>hosts tracked</span></div></div>
 </section>
-<section class="stats">
-<div><b>83</b><span>verified prices</span></div>
-<div><b>9</b><span>hosts tracked</span></div>
-<div><b>31 December 2026</b><span>last updated</span></div>
-<div><b>-</b><span>lowest USD-referenced price</span></div>
-</section>
-<section class="hosts"><h2>Hosts tracked</h2><div class="chips"><a class="chip" href="provider/hetzner.html">Hetzner <span>26</span></a><a class="chip" href="provider/netcup.html">netcup <span>5</span></a><a class="chip" href="provider/ovhcloud.html">OVHcloud <span>4</span></a><a class="chip" href="provider/ionos.html">IONOS <span>4</span></a><a class="chip" href="provider/accuwebhosting.html">AccuWeb Hosting <span>0</span></a><a class="chip" href="provider/knownhost.html">KnownHost <span>5</span></a><a class="chip" href="provider/cloudzy.html">Cloudzy <span>10</span></a><a class="chip" href="provider/lunanode.html">LunaNode <span>19</span></a><a class="chip" href="provider/hostwinds.html">Hostwinds <span>10</span></a></div></section>
-<section id="table"><h2>Cheapest VPS plans right now</h2><div class="table-wrap"><table>
+<section id="table">
+<div class="section-heading"><div><p class="eyebrow">PRICE RANKING</p><h2>Cheapest VPS plans</h2></div><label class="search"><span>Filter plans</span><input id="filter" type="search" placeholder="Host, plan or specs" aria-controls="home-plans"></label></div>
+<p id="result-count" class="filter-status" role="status" aria-live="polite"></p><div class="table-wrap"><table>
 <thead><tr><th>#</th><th>Plan</th><th>Host</th><th class="num">Price</th><th class="num">USD</th><th></th></tr></thead>
-<tbody><tr>
+<tbody id="home-plans"><tr>
 <td class="rank">1</td>
 <td><a class="plan" href="deal/cloudzy-512-mb-1-vcpu-20-gb-nvme.html">512 MB / 1 vCPU / 20 GB NVMe</a><div class="sub">512 MB DDR5 · 1 vCPU · 20 GB NVMe</div></td>
 <td><a href="provider/cloudzy.html">Cloudzy</a></td>
@@ -281,7 +275,8 @@ if (location.hostname === 'vps-price-radar.pages.dev') {
 <td class="num muted"></td>
 <td><a class="btn small" href="https://my.knownhost.com/order/main/packages/managed-nvme-vps/?group_id=49&amp;pricing_id=1007" rel="nofollow sponsored noopener" target="_blank">View on official site ↗</a></td>
 </tr></tbody></table></div>
-<p class="fine">USD prices are the host's own listed price. Other currencies are shown as billed; the USD figure in brackets is a reference conversion at the stored rate, not the amount you will be charged. Some European hosts show prices including or excluding VAT - the host's note is shown next to the price where we could read it.</p></section>
+<p class="fine">USD prices are the host's own listed price. Other currencies are shown as billed; the USD figure in brackets is a reference conversion at the stored rate, not the amount you will be charged. Some European hosts show prices including or excluding VAT - the host's note is shown next to the price where we could read it.</p></section><section class="hosts"><h2>Hosts tracked</h2><div class="chips"><a class="chip" href="provider/hetzner.html">Hetzner <span>26</span></a><a class="chip" href="provider/netcup.html">netcup <span>5</span></a><a class="chip" href="provider/ovhcloud.html">OVHcloud <span>4</span></a><a class="chip" href="provider/ionos.html">IONOS <span>4</span></a><a class="chip" href="provider/accuwebhosting.html">AccuWeb Hosting <span>0</span></a><a class="chip" href="provider/knownhost.html">KnownHost <span>5</span></a><a class="chip" href="provider/cloudzy.html">Cloudzy <span>10</span></a><a class="chip" href="provider/lunanode.html">LunaNode <span>19</span></a><a class="chip" href="provider/hostwinds.html">Hostwinds <span>10</span></a></div></section>
+<script>(()=>{const input=document.getElementById('filter'),rows=[...document.querySelectorAll('#home-plans tr')],count=document.getElementById('result-count');if(!input||!count)return;function update(){const q=input.value.trim().toLowerCase();let shown=0;for(const row of rows){const match=row.textContent.toLowerCase().includes(q);row.hidden=!match;if(match)shown++;}count.textContent=q?shown+' of '+rows.length+' plans shown':rows.length+' plans · sorted by price';}input.addEventListener('input',update);update();})();</script>
 <section><h2>VPS guides</h2><ul><li><a href="/guides/cheap-vps-monthly-price-comparison">cheap vps monthly price comparison</a></li><li><a href="/guides/cheap-vps-price-data-completeness">cheap vps price data completeness</a></li><li><a href="/guides/cheap-vps-price-link-destinations">cheap vps price link destinations</a></li><li><a href="/guides/cheap-vps-price-snapshot-changes">cheap vps price snapshot changes</a></li><li><a href="/guides/cheap-vps-storage-type-prices">cheap vps storage type prices</a></li></ul></section></main>
 <footer class="foot">
   <div class="wrap">

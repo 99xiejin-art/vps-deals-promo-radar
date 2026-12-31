@@ -3,31 +3,24 @@
 [▮ VPS Deals ](https://vpspriceradar.com/)
 [Home ](https://vpspriceradar.com/)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
-vps主机 · 31 December 2026 
+ VPS PRICE TRACKER 
 
-# Cheap VPS Deals 
+# Compare VPS prices from official host pages 
 
-Cheap VPS Deals helps you compare cheap VPS hosting options. Every price on this site is read directly from the host's own public pricing page by an automated pipeline that runs every 6 hours. No invented discounts, no stale estimates: if a price cannot be read, the plan is not listed. 
-
-When choosing a cheap VPS server, you can compare affordable VPS plans from cheap VPS providers. 
+Current plans and prices, checked every 6 hours. If a price cannot be verified on a public provider page, it is not listed. 
 
 Prices checked 31 December 2026 
-
-[See today's cheapest plans ](https://vpspriceradar.com/index.html#table)[Compare all providers ](https://vpspriceradar.com/compare.html)
+[Compare all providers ↗ ](https://vpspriceradar.com/compare.html)
 
 83 verified prices 
 
 9 hosts tracked 
 
-31 December 2026 last updated 
+PRICE RANKING 
 
-- lowest USD-referenced price 
+## Cheapest VPS plans 
 
-## Hosts tracked 
-
-[Hetzner 26 ](https://vpspriceradar.com/provider/hetzner.html)[netcup 5 ](https://vpspriceradar.com/provider/netcup.html)[OVHcloud 4 ](https://vpspriceradar.com/provider/ovhcloud.html)[IONOS 4 ](https://vpspriceradar.com/provider/ionos.html)[AccuWeb Hosting 0 ](https://vpspriceradar.com/provider/accuwebhosting.html)[KnownHost 5 ](https://vpspriceradar.com/provider/knownhost.html)[Cloudzy 10 ](https://vpspriceradar.com/provider/cloudzy.html)[LunaNode 19 ](https://vpspriceradar.com/provider/lunanode.html)[Hostwinds 10 ](https://vpspriceradar.com/provider/hostwinds.html)
-
-## Cheapest VPS plans right now 
+Filter plans 
 
  | #  | Plan  | Host  | Price  | USD  | 
 
@@ -152,6 +145,10 @@ Prices checked 31 December 2026
  | [KnownHost ](https://vpspriceradar.com/provider/knownhost.html) | $53.25 /mo  |  | [View on official site ↗ ](https://my.knownhost.com/order/main/packages/managed-nvme-vps/?group_id=49&pricing_id=1007)
 
 USD prices are the host's own listed price. Other currencies are shown as billed; the USD figure in brackets is a reference conversion at the stored rate, not the amount you will be charged. Some European hosts show prices including or excluding VAT - the host's note is shown next to the price where we could read it. 
+
+## Hosts tracked 
+
+[Hetzner 26 ](https://vpspriceradar.com/provider/hetzner.html)[netcup 5 ](https://vpspriceradar.com/provider/netcup.html)[OVHcloud 4 ](https://vpspriceradar.com/provider/ovhcloud.html)[IONOS 4 ](https://vpspriceradar.com/provider/ionos.html)[AccuWeb Hosting 0 ](https://vpspriceradar.com/provider/accuwebhosting.html)[KnownHost 5 ](https://vpspriceradar.com/provider/knownhost.html)[Cloudzy 10 ](https://vpspriceradar.com/provider/cloudzy.html)[LunaNode 19 ](https://vpspriceradar.com/provider/lunanode.html)[Hostwinds 10 ](https://vpspriceradar.com/provider/hostwinds.html)
 
 ## VPS guides 
 
