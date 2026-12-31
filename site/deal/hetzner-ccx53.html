@@ -12,7 +12,9 @@ if (location.hostname === 'vps-price-radar.pages.dev') {
   var analyticsScript = document.createElement('script');
   analyticsScript.async = true;
   analyticsScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-MV10648WTW';
-  document.head.appendChild(analyticsScript);
+  window.addEventListener('load', function () {
+    window.setTimeout(function () { document.head.appendChild(analyticsScript); }, 3000);
+  }, { once: true });
 }
 </script>
 <title>Hetzner CCX53 - €453.49/mo (December 2026)</title>
