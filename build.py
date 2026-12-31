@@ -346,17 +346,18 @@ def build_home(cfg, doc, active, providers_by_name) -> str:
         f'<a class="chip" href="{provider_url(p.name)}">{h(getattr(cfg, "display", {}).get(p.name, p.name))}'
         f' <span>{sum(1 for o in active if o["provider"] == p.name)}</span></a>' for p in cfg.providers)
     body = f'''<section class="hero">
-<p class="eyebrow">{h(cfg.niche)} · {h(long_date(gen))}</p>
-<h1>Cheap VPS Deals</h1>
-<p class="lead">Cheap VPS Deals helps you compare cheap VPS hosting options. {t("hero_p", freq=cfg.update_hours)}</p>
-<p>When choosing a cheap VPS server, you can compare affordable VPS plans from cheap VPS providers.</p>
-<p class="asof">{t("asof", date=long_date(gen))}</p>
-<div class="cta-row"><a class="btn" href="#table">{t("hero_cta")}</a><a class="btn ghost" href="compare.html">{t("hero_cta2")}</a></div>
+<div class="hero-copy"><p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> VPS PRICE TRACKER</p>
+<h1>Compare VPS prices from official host pages</h1>
+<p class="lead">Current plans and prices, checked every {cfg.update_hours} hours. If a price cannot be verified on a public provider page, it is not listed.</p>
+<div class="hero-meta"><p class="asof">{t("asof", date=long_date(gen))}</p><a href="compare.html" class="btn ghost">{t("hero_cta2")} <span aria-hidden="true">↗</span></a></div></div>
+<div class="hero-summary" aria-label="Price tracker summary"><div><strong>{len(active)}</strong><span>{t("stat_offers")}</span></div><div><strong>{n_hosts}</strong><span>{t("stat_hosts")}</span></div></div>
 </section>
-{stats}
-<section class="hosts"><h2>Hosts tracked</h2><div class="chips">{hosts}</div></section>
-<section id="table"><h2>Cheapest VPS plans right now</h2>{table}
+<section id="table">
+<div class="section-heading"><div><p class="eyebrow">PRICE RANKING</p><h2>Cheapest VPS plans</h2></div><label class="search"><span>Filter plans</span><input id="filter" type="search" placeholder="Host, plan or specs" aria-controls="home-plans"></label></div>
+<p id="result-count" class="filter-status" role="status" aria-live="polite"></p>{table.replace('<tbody>', '<tbody id="home-plans">')}
 <p class="fine">{t("note_ref")} {t("note_vat")}</p></section>'''
+    body += f'''<section class="hosts"><h2>Hosts tracked</h2><div class="chips">{hosts}</div></section>
+<script>(()=>{{const input=document.getElementById('filter'),rows=[...document.querySelectorAll('#home-plans tr')],count=document.getElementById('result-count');if(!input||!count)return;function update(){{const q=input.value.trim().toLowerCase();let shown=0;for(const row of rows){{const match=row.textContent.toLowerCase().includes(q);row.hidden=!match;if(match)shown++;}}count.textContent=q?shown+' of '+rows.length+' plans shown':rows.length+' plans · sorted by price';}}input.addEventListener('input',update);update();}})();</script>'''
     item_list = {
         "@context": "https://schema.org", "@type": "ItemList", "name": "Cheapest VPS plans",
         "itemListOrder": "https://schema.org/ItemListOrderAscending",
