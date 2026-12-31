@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [Hostwinds ](https://vpspriceradar.com/provider/hostwinds.html) / 1 CPU CPU / 2 GB RAM / 50 GB 
-Hostwinds · 2026-12-30 
+Hostwinds · 2026-12-31 
 
 # Hostwinds 1 CPU CPU / 2 GB RAM / 50 GB 
 
@@ -13,7 +13,7 @@ $14.29 /mo
 Listed price on the official page 
 
 [Open Hostwinds official page ↗ ](https://clients.hostwinds.com/buycloud/376)
-Prices checked 30 December 2026. 
+Prices checked 31 December 2026. 
 
 ## What we read 
 
@@ -29,7 +29,7 @@ CPU 1 CPU
 
 Storage 50 GB 
 
-Last checked 30 December 2026 
+Last checked 31 December 2026 
 
 First seen 23 December 2026 
 

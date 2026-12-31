@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [Cloudzy ](https://vpspriceradar.com/provider/cloudzy.html) / 64 GB / 16 vCPU / 1500 GB NVMe 
-Cloudzy · 2026-12-30 
+Cloudzy · 2026-12-31 
 
 # Cloudzy 64 GB / 16 vCPU / 1500 GB NVMe 
 
@@ -13,7 +13,7 @@ $199.98 /mo
 Listed price on the official page 
 
 [Open Cloudzy official page ↗ ](https://cloudzy.com/pricing/#vps)
-Prices checked 30 December 2026. 
+Prices checked 31 December 2026. 
 
 ## What we read 
 
@@ -29,7 +29,7 @@ CPU 16 vCPU
 
 Storage 1500 GB NVMe 
 
-Last checked 30 December 2026 
+Last checked 31 December 2026 
 
 First seen 23 December 2026 
 

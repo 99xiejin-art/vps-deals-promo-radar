@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [Hetzner ](https://vpspriceradar.com/provider/hetzner.html) / CPX51 
-Hetzner · 2026-12-30 
+Hetzner · 2026-12-31 
 
 # Hetzner CPX51 
 
@@ -13,7 +13,7 @@ Hetzner · 2026-12-30
 Listed price on the official page 
 
 [Open Hetzner official page ↗ ](https://console.hetzner.com/create/server?type=cpx51&useIPv4=true&useIPv6=false&usePrivateNet=false&location=ash)
-Prices checked 30 December 2026. USD prices are the host's own listed price. Other currencies are shown as billed; the USD figure in brackets is a reference conversion at the stored rate, not the amount you will be charged. 
+Prices checked 31 December 2026. USD prices are the host's own listed price. Other currencies are shown as billed; the USD figure in brackets is a reference conversion at the stored rate, not the amount you will be charged. 
 
 ## What we read 
 
@@ -23,7 +23,7 @@ Plan name CPX51
 
 Current listed price €238.49 per month 
 
-Last checked 30 December 2026 
+Last checked 31 December 2026 
 
 First seen 23 December 2026 
 

@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [netcup ](https://vpspriceradar.com/provider/netcup.html) / VPS 500 G12.5 
-netcup · 2026-12-30 
+netcup · 2026-12-31 
 
 # netcup VPS 500 G12.5 12-month term 
 
@@ -13,7 +13,7 @@ netcup · 2026-12-30
 Listed price on the official page · incl. 19% VAT 
 
 [Open netcup official page ↗ ](https://www.netcup.com/en/server/vps)
-Prices checked 30 December 2026. USD prices are the host's own listed price. Other currencies are shown as billed; the USD figure in brackets is a reference conversion at the stored rate, not the amount you will be charged. 
+Prices checked 31 December 2026. USD prices are the host's own listed price. Other currencies are shown as billed; the USD figure in brackets is a reference conversion at the stored rate, not the amount you will be charged. 
 
 ## What we read 
 
@@ -33,7 +33,7 @@ Contract term 12 months
 
 VAT note incl. 19% VAT 
 
-Last checked 30 December 2026 
+Last checked 31 December 2026 
 
 First seen 23 December 2026 
 
