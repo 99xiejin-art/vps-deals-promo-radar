@@ -162,6 +162,8 @@ USD prices are the host's own listed price. Other currencies are shown as billed
 
 - [cheap vps storage type prices ](https://vpspriceradar.com/guides/cheap-vps-storage-type-prices)
 
+- [cheap vps under 10 resources ](https://vpspriceradar.com/guides/cheap-vps-under-10-resources)
+
 VPS Deals  · Live VPS prices, read straight from official host pages 
 
 Independent price tracker. Prices, plan names and availability belong to each host and can change at any time - always confirm on the official page. 
