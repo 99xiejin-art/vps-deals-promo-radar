@@ -44,7 +44,7 @@ Filter plans
 4 GB · 2 vCPU · 40 GB SSD NVMe 
  | [OVHcloud ](https://vpspriceradar.com/provider/ovhcloud.html) | $4.54 /mo  |  | [View on official site ↗ ](https://www.ovhcloud.com/en/vps/configurator/?planCode=vps-2027-model1)
 
- | 6  | [VPS Edge ](https://vpspriceradar.com/deal/accuwebhosting-vps-edge.html)New 
+ | 6  | [VPS Edge ](https://vpspriceradar.com/deal/accuwebhosting-vps-edge.html)
 
  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $4.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-edge)
 
@@ -68,7 +68,7 @@ Filter plans
 8 GB · 4 vCPU · 75 GB SSD NVMe 
  | [OVHcloud ](https://vpspriceradar.com/provider/ovhcloud.html) | $8.5 /mo  |  | [View on official site ↗ ](https://www.ovhcloud.com/en/vps/configurator/?planCode=vps-2027-model2)
 
- | 12  | [VPS Peak ](https://vpspriceradar.com/deal/accuwebhosting-vps-peak.html)New 
+ | 12  | [VPS Peak ](https://vpspriceradar.com/deal/accuwebhosting-vps-peak.html)
 
  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $9.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-peak)
 
@@ -96,11 +96,11 @@ Filter plans
 4 GB DDR5 Popular · 2 vCPU · 120 GB NVMe 
  | [Cloudzy ](https://vpspriceradar.com/provider/cloudzy.html) | $14.48 /mo  |  | [View on official site ↗ ](https://cloudzy.com/pricing/#vps)
 
- | 19  | [VPS Earth + ](https://vpspriceradar.com/deal/accuwebhosting-vps-earth-plus.html)New 
+ | 19  | [VPS Earth + ](https://vpspriceradar.com/deal/accuwebhosting-vps-earth-plus.html)
 
  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $15.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-earth)
 
- | 20  | [VPS Power ](https://vpspriceradar.com/deal/accuwebhosting-vps-power.html)New 
+ | 20  | [VPS Power ](https://vpspriceradar.com/deal/accuwebhosting-vps-power.html)
 
  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $19.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-power)
 
@@ -132,7 +132,7 @@ Filter plans
 8 GB · 4 vCPU · 70 GB 
  | [LunaNode ](https://vpspriceradar.com/provider/lunanode.html) | $28 /mo  |  | [View on official site ↗ ](https://dynamic.lunanode.com/signup)
 
- | 28  | [VPS Saturn + ](https://vpspriceradar.com/deal/accuwebhosting-vps-saturn-plus.html)New 
+ | 28  | [VPS Saturn + ](https://vpspriceradar.com/deal/accuwebhosting-vps-saturn-plus.html)
 
  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $31.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-saturn)
 
@@ -140,7 +140,7 @@ Filter plans
 12 GB DDR5 · 4 vCPU · 300 GB NVMe 
  | [Cloudzy ](https://vpspriceradar.com/provider/cloudzy.html) | $34.98 /mo  |  | [View on official site ↗ ](https://cloudzy.com/pricing/#vps)
 
- | 30  | [VPS Supreme ](https://vpspriceradar.com/deal/accuwebhosting-vps-supreme.html)New 
+ | 30  | [VPS Supreme ](https://vpspriceradar.com/deal/accuwebhosting-vps-supreme.html)
 
  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $39.99 /mo  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-supreme)
 

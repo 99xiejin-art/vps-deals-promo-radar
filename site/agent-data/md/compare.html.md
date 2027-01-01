@@ -23,7 +23,7 @@ All Hetzner netcup OVHcloud IONOS AccuWeb Hosting KnownHost Cloudzy LunaNode Hos
 
  | 5  | [VPS-1 ](https://vpspriceradar.com/deal/ovhcloud-vps-1.html)From  | [OVHcloud ](https://vpspriceradar.com/provider/ovhcloud.html) | $4.54 /mo  |  | 4 GB · 2 vCPU · 40 GB SSD NVMe  | [View on official site ↗ ](https://www.ovhcloud.com/en/vps/configurator/?planCode=vps-2027-model1)
 
- | 6  | [VPS Edge ](https://vpspriceradar.com/deal/accuwebhosting-vps-edge.html)New  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $4.99 /mo  |  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-edge)
+ | 6  | [VPS Edge ](https://vpspriceradar.com/deal/accuwebhosting-vps-edge.html) | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $4.99 /mo  |  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-edge)
 
  | 7  | [VPS S+ ](https://vpspriceradar.com/deal/ionos-vps-s-plus.html) | [IONOS ](https://vpspriceradar.com/provider/ionos.html) | $6 /mo  |  | 2 GB · 1 vCPU · 60 GB  | [View on official site ↗ ](https://www.ionos.com/servers/vps#vps-s)
 
@@ -35,7 +35,7 @@ All Hetzner netcup OVHcloud IONOS AccuWeb Hosting KnownHost Cloudzy LunaNode Hos
 
  | 11  | [VPS-2 ](https://vpspriceradar.com/deal/ovhcloud-vps-2.html)From  | [OVHcloud ](https://vpspriceradar.com/provider/ovhcloud.html) | $8.5 /mo  |  | 8 GB · 4 vCPU · 75 GB SSD NVMe  | [View on official site ↗ ](https://www.ovhcloud.com/en/vps/configurator/?planCode=vps-2027-model2)
 
- | 12  | [VPS Peak ](https://vpspriceradar.com/deal/accuwebhosting-vps-peak.html)New  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $9.99 /mo  |  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-peak)
+ | 12  | [VPS Peak ](https://vpspriceradar.com/deal/accuwebhosting-vps-peak.html) | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $9.99 /mo  |  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-peak)
 
  | 13  | [1 CPU CPU / 1 GB RAM / 30 GB ](https://vpspriceradar.com/deal/hostwinds-1-cpu-cpu-1-gb-ram-30-gb.html) | [Hostwinds ](https://vpspriceradar.com/provider/hostwinds.html) | $10.99 /mo  |  | 1 GB · 1 CPU · 30 GB  | [View on official site ↗ ](https://clients.hostwinds.com/buycloud/373)
 
@@ -49,9 +49,9 @@ All Hetzner netcup OVHcloud IONOS AccuWeb Hosting KnownHost Cloudzy LunaNode Hos
 
  | 18  | [4 GB / 2 vCPU / 120 GB NVMe ](https://vpspriceradar.com/deal/cloudzy-4-gb-2-vcpu-120-gb-nvme.html) | [Cloudzy ](https://vpspriceradar.com/provider/cloudzy.html) | $14.48 /mo  |  | 4 GB DDR5 Popular · 2 vCPU · 120 GB NVMe  | [View on official site ↗ ](https://cloudzy.com/pricing/#vps)
 
- | 19  | [VPS Earth + ](https://vpspriceradar.com/deal/accuwebhosting-vps-earth-plus.html)New  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $15.99 /mo  |  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-earth)
+ | 19  | [VPS Earth + ](https://vpspriceradar.com/deal/accuwebhosting-vps-earth-plus.html) | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $15.99 /mo  |  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-earth)
 
- | 20  | [VPS Power ](https://vpspriceradar.com/deal/accuwebhosting-vps-power.html)New  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $19.99 /mo  |  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-power)
+ | 20  | [VPS Power ](https://vpspriceradar.com/deal/accuwebhosting-vps-power.html) | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $19.99 /mo  |  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-power)
 
  | 21  | [c.1 ](https://vpspriceradar.com/deal/lunanode-c-1.html) | [LunaNode ](https://vpspriceradar.com/provider/lunanode.html) | $20 /mo  |  | 5 GB · 1 vCPU · 100 GB  | [View on official site ↗ ](https://dynamic.lunanode.com/signup)
 
@@ -67,11 +67,11 @@ All Hetzner netcup OVHcloud IONOS AccuWeb Hosting KnownHost Cloudzy LunaNode Hos
 
  | 27  | [m.8 ](https://vpspriceradar.com/deal/lunanode-m-8.html) | [LunaNode ](https://vpspriceradar.com/provider/lunanode.html) | $28 /mo  |  | 8 GB · 4 vCPU · 70 GB  | [View on official site ↗ ](https://dynamic.lunanode.com/signup)
 
- | 28  | [VPS Saturn + ](https://vpspriceradar.com/deal/accuwebhosting-vps-saturn-plus.html)New  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $31.99 /mo  |  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-saturn)
+ | 28  | [VPS Saturn + ](https://vpspriceradar.com/deal/accuwebhosting-vps-saturn-plus.html) | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $31.99 /mo  |  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-saturn)
 
  | 29  | [12 GB / 4 vCPU / 300 GB NVMe ](https://vpspriceradar.com/deal/cloudzy-12-gb-4-vcpu-300-gb-nvme.html) | [Cloudzy ](https://vpspriceradar.com/provider/cloudzy.html) | $34.98 /mo  |  | 12 GB DDR5 · 4 vCPU · 300 GB NVMe  | [View on official site ↗ ](https://cloudzy.com/pricing/#vps)
 
- | 30  | [VPS Supreme ](https://vpspriceradar.com/deal/accuwebhosting-vps-supreme.html)New  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $39.99 /mo  |  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-supreme)
+ | 30  | [VPS Supreme ](https://vpspriceradar.com/deal/accuwebhosting-vps-supreme.html) | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $39.99 /mo  |  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-supreme)
 
  | 31  | [2 CPU CPU / 4 GB RAM / 75 GB ](https://vpspriceradar.com/deal/hostwinds-2-cpu-cpu-4-gb-ram-75-gb.html) | [Hostwinds ](https://vpspriceradar.com/provider/hostwinds.html) | $39.99 /mo  |  | 4 GB · 2 CPU · 75 GB  | [View on official site ↗ ](https://clients.hostwinds.com/buycloud/379)
 
@@ -89,7 +89,7 @@ All Hetzner netcup OVHcloud IONOS AccuWeb Hosting KnownHost Cloudzy LunaNode Hos
 
  | 38  | [m.16 ](https://vpspriceradar.com/deal/lunanode-m-16.html) | [LunaNode ](https://vpspriceradar.com/provider/lunanode.html) | $56 /mo  |  | 16 GB · 6 vCPU · 125 GB  | [View on official site ↗ ](https://dynamic.lunanode.com/signup)
 
- | 39  | [VPS Sun + ](https://vpspriceradar.com/deal/accuwebhosting-vps-sun-plus.html)New  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $63.99 /mo  |  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-sun)
+ | 39  | [VPS Sun + ](https://vpspriceradar.com/deal/accuwebhosting-vps-sun-plus.html) | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $63.99 /mo  |  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-sun)
 
  | 40  | [24 GB / 8 vCPU / 450 GB NVMe ](https://vpspriceradar.com/deal/cloudzy-24-gb-8-vcpu-450-gb-nvme.html) | [Cloudzy ](https://vpspriceradar.com/provider/cloudzy.html) | $69.98 /mo  |  | 24 GB DDR5 · 8 vCPU · 450 GB NVMe  | [View on official site ↗ ](https://cloudzy.com/pricing/#vps)
 
@@ -111,7 +111,7 @@ All Hetzner netcup OVHcloud IONOS AccuWeb Hosting KnownHost Cloudzy LunaNode Hos
 
  | 49  | [Premium VPS Server ](https://vpspriceradar.com/deal/knownhost-premium-vps-server.html)From  | [KnownHost ](https://vpspriceradar.com/provider/knownhost.html) | $113.25 /mo  |  | 14 GB · 10 vCPU · 350 GB  | [View on official site ↗ ](https://my.knownhost.com/order/main/packages/managed-nvme-vps/?group_id=49&pricing_id=1019)
 
- | 50  | [VPS Galaxy + ](https://vpspriceradar.com/deal/accuwebhosting-vps-galaxy-plus.html)New  | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $139.99 /mo  |  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-galaxy)
+ | 50  | [VPS Galaxy + ](https://vpspriceradar.com/deal/accuwebhosting-vps-galaxy-plus.html) | [AccuWeb Hosting ](https://vpspriceradar.com/provider/accuwebhosting.html) | $139.99 /mo  |  |  | [View on official site ↗ ](https://www.accuwebhosting.com/vps-hosting.html#vps-galaxy)
 
  | 51  | [6 CPU CPU / 16 GB RAM / 300 GB ](https://vpspriceradar.com/deal/hostwinds-6-cpu-cpu-16-gb-ram-300-gb.html) | [Hostwinds ](https://vpspriceradar.com/provider/hostwinds.html) | $146.99 /mo  |  | 16 GB · 6 CPU · 300 GB  | [View on official site ↗ ](https://clients.hostwinds.com/buycloud/391)
 
