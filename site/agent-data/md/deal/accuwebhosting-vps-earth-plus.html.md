@@ -23,7 +23,7 @@ Plan name VPS Earth +
 
 Current listed price $15.99 per month 
 
-Offer valid until 2027-04-02 
+Offer valid until 2027-04-03 
 
 Last checked 1 January 2027 
 
