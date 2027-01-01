@@ -19,7 +19,7 @@ For corrections or questions, visit the [contact page ](https://vpspriceradar.co
 
 A deterministic Python pipeline fetches each host's public pricing page every 6 hours from GitHub Actions, parses the plans it can verify from the server-rendered page, and rebuilds this static site. No AI model runs at build time, no API keys are used, and nothing is scraped from behind a login. 
 
-Last pipeline run: 31 December 2026 
+Last pipeline run: 1 January 2027 
 
 ## What we will never do 
 
@@ -39,6 +39,6 @@ VPS Deals  · Live VPS prices, read straight from official host pages
 
 Independent price tracker. Prices, plan names and availability belong to each host and can change at any time - always confirm on the official page. 
 
-© 2026 VPS Deals · Site rules: .ilang/site.ilang 
+© 2027 VPS Deals · Site rules: .ilang/site.ilang 
 
 [About ](https://vpspriceradar.com/about.html) · [Privacy policy ](https://vpspriceradar.com/privacy.html) · [Contact ](https://vpspriceradar.com/contact.html)

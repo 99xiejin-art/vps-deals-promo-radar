@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [Hetzner ](https://vpspriceradar.com/provider/hetzner.html) / CPX32 
-Hetzner · 2026-12-31 
+Hetzner · 2027-01-01 
 
 # Hetzner CPX32 
 
@@ -13,7 +13,7 @@ Hetzner · 2026-12-31
 Listed price on the official page 
 
 [Open Hetzner official page ↗ ](https://console.hetzner.com/create/server?type=cpx32&useIPv4=true&useIPv6=false&usePrivateNet=false&location=hel1)
-Prices checked 31 December 2026. USD prices are the host's own listed price. Other currencies are shown as billed; the USD figure in brackets is a reference conversion at the stored rate, not the amount you will be charged. 
+Prices checked 1 January 2027. USD prices are the host's own listed price. Other currencies are shown as billed; the USD figure in brackets is a reference conversion at the stored rate, not the amount you will be charged. 
 
 ## What we read 
 
@@ -23,7 +23,7 @@ Plan name CPX32
 
 Current listed price €30.49 per month 
 
-Last checked 31 December 2026 
+Last checked 1 January 2027 
 
 First seen 23 December 2026 
 
@@ -43,6 +43,6 @@ VPS Deals  · Live VPS prices, read straight from official host pages
 
 Independent price tracker. Prices, plan names and availability belong to each host and can change at any time - always confirm on the official page. 
 
-© 2026 VPS Deals · Site rules: .ilang/site.ilang 
+© 2027 VPS Deals · Site rules: .ilang/site.ilang 
 
 [About ](https://vpspriceradar.com/about.html) · [Privacy policy ](https://vpspriceradar.com/privacy.html) · [Contact ](https://vpspriceradar.com/contact.html)

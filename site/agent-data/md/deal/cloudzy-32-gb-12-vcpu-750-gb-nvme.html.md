@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [Cloudzy ](https://vpspriceradar.com/provider/cloudzy.html) / 32 GB / 12 vCPU / 750 GB NVMe 
-Cloudzy · 2026-12-31 
+Cloudzy · 2027-01-01 
 
 # Cloudzy 32 GB / 12 vCPU / 750 GB NVMe 
 
@@ -13,7 +13,7 @@ $109.98 /mo
 Listed price on the official page 
 
 [Open Cloudzy official page ↗ ](https://cloudzy.com/pricing/#vps)
-Prices checked 31 December 2026. 
+Prices checked 1 January 2027. 
 
 ## What we read 
 
@@ -29,7 +29,7 @@ CPU 12 vCPU
 
 Storage 750 GB NVMe 
 
-Last checked 31 December 2026 
+Last checked 1 January 2027 
 
 First seen 23 December 2026 
 
@@ -49,6 +49,6 @@ VPS Deals  · Live VPS prices, read straight from official host pages
 
 Independent price tracker. Prices, plan names and availability belong to each host and can change at any time - always confirm on the official page. 
 
-© 2026 VPS Deals · Site rules: .ilang/site.ilang 
+© 2027 VPS Deals · Site rules: .ilang/site.ilang 
 
 [About ](https://vpspriceradar.com/about.html) · [Privacy policy ](https://vpspriceradar.com/privacy.html) · [Contact ](https://vpspriceradar.com/contact.html)

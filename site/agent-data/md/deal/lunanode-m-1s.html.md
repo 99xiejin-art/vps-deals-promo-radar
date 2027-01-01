@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [LunaNode ](https://vpspriceradar.com/provider/lunanode.html) / m.1s 
-LunaNode · 2026-12-31 
+LunaNode · 2027-01-01 
 
 # LunaNode m.1s 
 
@@ -13,7 +13,7 @@ $3.5 /mo
 Listed price on the official page 
 
 [Open LunaNode official page ↗ ](https://dynamic.lunanode.com/signup)
-Prices checked 31 December 2026. 
+Prices checked 1 January 2027. 
 
 ## What we read 
 
@@ -29,7 +29,7 @@ CPU 1 vCPU
 
 Storage 15 GB 
 
-Last checked 31 December 2026 
+Last checked 1 January 2027 
 
 First seen 23 December 2026 
 
@@ -49,6 +49,6 @@ VPS Deals  · Live VPS prices, read straight from official host pages
 
 Independent price tracker. Prices, plan names and availability belong to each host and can change at any time - always confirm on the official page. 
 
-© 2026 VPS Deals · Site rules: .ilang/site.ilang 
+© 2027 VPS Deals · Site rules: .ilang/site.ilang 
 
 [About ](https://vpspriceradar.com/about.html) · [Privacy policy ](https://vpspriceradar.com/privacy.html) · [Contact ](https://vpspriceradar.com/contact.html)
