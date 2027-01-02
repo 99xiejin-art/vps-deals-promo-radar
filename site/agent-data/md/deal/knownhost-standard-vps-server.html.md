@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [KnownHost ](https://vpspriceradar.com/provider/knownhost.html) / Standard VPS Server 
-KnownHost · 2027-01-01 
+KnownHost · 2027-01-02 
 
 # KnownHost Standard VPS Server From 
 
@@ -13,7 +13,7 @@ $73.25 /mo
 Listed price on the official page 
 
 [Open KnownHost official page ↗ ](https://my.knownhost.com/order/main/packages/managed-nvme-vps/?group_id=49&pricing_id=1011)
-Prices checked 1 January 2027. 
+Prices checked 2 January 2027. 
 
 ## What we read 
 
@@ -29,7 +29,7 @@ CPU 6 vCPU
 
 Storage 200 GB 
 
-Last checked 1 January 2027 
+Last checked 2 January 2027 
 
 First seen 23 December 2026 
 

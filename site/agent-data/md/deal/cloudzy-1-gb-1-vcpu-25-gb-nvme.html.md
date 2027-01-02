@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [Cloudzy ](https://vpspriceradar.com/provider/cloudzy.html) / 1 GB / 1 vCPU / 25 GB NVMe 
-Cloudzy · 2027-01-01 
+Cloudzy · 2027-01-02 
 
 # Cloudzy 1 GB / 1 vCPU / 25 GB NVMe 
 
@@ -13,7 +13,7 @@ $3.48 /mo
 Listed price on the official page 
 
 [Open Cloudzy official page ↗ ](https://cloudzy.com/pricing/#vps)
-Prices checked 1 January 2027. 
+Prices checked 2 January 2027. 
 
 ## What we read 
 
@@ -29,7 +29,7 @@ CPU 1 vCPU
 
 Storage 25 GB NVMe 
 
-Last checked 1 January 2027 
+Last checked 2 January 2027 
 
 First seen 23 December 2026 
 

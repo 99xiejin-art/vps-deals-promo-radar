@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [LunaNode ](https://vpspriceradar.com/provider/lunanode.html) / m.8 
-LunaNode · 2027-01-01 
+LunaNode · 2027-01-02 
 
 # LunaNode m.8 
 
@@ -13,7 +13,7 @@ $28 /mo
 Listed price on the official page 
 
 [Open LunaNode official page ↗ ](https://dynamic.lunanode.com/signup)
-Prices checked 1 January 2027. 
+Prices checked 2 January 2027. 
 
 ## What we read 
 
@@ -29,7 +29,7 @@ CPU 4 vCPU
 
 Storage 70 GB 
 
-Last checked 1 January 2027 
+Last checked 2 January 2027 
 
 First seen 23 December 2026 
 

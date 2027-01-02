@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [Hostwinds ](https://vpspriceradar.com/provider/hostwinds.html) / 6 CPU CPU / 16 GB RAM / 300 GB 
-Hostwinds · 2027-01-01 
+Hostwinds · 2027-01-02 
 
 # Hostwinds 6 CPU CPU / 16 GB RAM / 300 GB 
 
@@ -13,7 +13,7 @@ $146.99 /mo
 Listed price on the official page 
 
 [Open Hostwinds official page ↗ ](https://clients.hostwinds.com/buycloud/391)
-Prices checked 1 January 2027. 
+Prices checked 2 January 2027. 
 
 ## What we read 
 
@@ -29,7 +29,7 @@ CPU 6 CPU
 
 Storage 300 GB 
 
-Last checked 1 January 2027 
+Last checked 2 January 2027 
 
 First seen 23 December 2026 
 

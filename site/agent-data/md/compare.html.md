@@ -7,7 +7,7 @@
 
 # Compare VPS prices 
 
-Every plan below was read from its host's official pricing page on 1 January 2027. Sorted by USD-referenced monthly price. Specs are shown only where the host's page states them. 
+Every plan below was read from its host's official pricing page on 2 January 2027. Sorted by USD-referenced monthly price. Specs are shown only where the host's page states them. 
 
 All Hetzner netcup OVHcloud IONOS AccuWeb Hosting KnownHost Cloudzy LunaNode Hostwinds 
 

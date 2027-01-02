@@ -4,7 +4,7 @@
 [Home ](https://vpspriceradar.com/index.html)[Compare ](https://vpspriceradar.com/compare.html)[How this works ](https://vpspriceradar.com/about.html)[Contact ](https://vpspriceradar.com/contact.html)
 
 [Home ](https://vpspriceradar.com/index.html) / [netcup ](https://vpspriceradar.com/provider/netcup.html) / VPS 8000 G12.5 
-netcup · 2027-01-01 
+netcup · 2027-01-02 
 
 # netcup VPS 8000 G12.5 12-month term 
 
@@ -13,7 +13,7 @@ netcup · 2027-01-01
 Listed price on the official page · incl. 19% VAT 
 
 [Open netcup official page ↗ ](https://www.netcup.com/en/server/vps/vps-8000-g12.5-iv-24m-eu#vps-8000-g12.5-iv-12m-eu)
-Prices checked 1 January 2027. USD prices are the host's own listed price. Other currencies are shown as billed; the USD figure in brackets is a reference conversion at the stored rate, not the amount you will be charged. 
+Prices checked 2 January 2027. USD prices are the host's own listed price. Other currencies are shown as billed; the USD figure in brackets is a reference conversion at the stored rate, not the amount you will be charged. 
 
 ## What we read 
 
@@ -33,7 +33,7 @@ Contract term 12 months
 
 VAT note incl. 19% VAT 
 
-Last checked 1 January 2027 
+Last checked 2 January 2027 
 
 First seen 23 December 2026 
 

@@ -9,7 +9,7 @@
 
 Current plans and prices, checked every 6 hours. If a price cannot be verified on a public provider page, it is not listed. 
 
-Prices checked 1 January 2027 
+Prices checked 2 January 2027 
 [Compare all providers ↗ ](https://vpspriceradar.com/compare.html)
 
 91 verified prices 

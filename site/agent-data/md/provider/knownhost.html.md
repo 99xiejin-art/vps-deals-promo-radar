@@ -7,7 +7,7 @@
 
 # KnownHost VPS plans 
 
-KnownHost VPS plans read from the official pricing page on 1 January 2027. 5 plans with a listed price. The official page is always the source of truth. 
+KnownHost VPS plans read from the official pricing page on 2 January 2027. 5 plans with a listed price. The official page is always the source of truth. 
 
 [Official source page ↗ ](https://www.knownhost.com)
 
