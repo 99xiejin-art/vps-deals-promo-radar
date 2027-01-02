@@ -23,7 +23,7 @@ Plan name VPS Power
 
 Current listed price $19.99 per month 
 
-Offer valid until 2027-04-03 
+Offer valid until 2027-04-04 
 
 Last checked 2 January 2027 
 
